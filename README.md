@@ -52,7 +52,7 @@ macOS on Apple Silicon or Intel. Rendering uses VideoToolbox and falls back to l
 | librosa (for beat-synced edits) | `bash tools/music/setup.sh` (makes a private Python environment in `tools/music/.venv`) |
 
 ```bash
-gh repo clone <owner>/halloween-reel && cd halloween-reel
+gh repo clone hmle123/hyper-super-reel && cd hyper-super-reel
 npm install --legacy-peer-deps
 cp .dev.vars.example .dev.vars   # then fill it in (see below)
 ```
@@ -78,7 +78,7 @@ claude mcp add hyperedit -- node "$(pwd)/scripts/mcp-server.js"
 ```
 **Claude Desktop**: add this to `~/Library/Application Support/Claude/claude_desktop_config.json`, then restart the app:
 ```json
-{ "mcpServers": { "hyperedit": { "command": "node", "args": ["/full/path/to/halloween-reel/scripts/mcp-server.js"] } } }
+{ "mcpServers": { "hyperedit": { "command": "node", "args": ["/full/path/to/hyper-super-reel/scripts/mcp-server.js"] } } }
 ```
 The server reads keys from `.dev.vars` by itself.
 

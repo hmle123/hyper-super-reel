@@ -27,7 +27,7 @@ gh --version     # → brew install gh
 Optional: `brew install clamav`. If they want it, set up `freshclam`: copy the sample `freshclam.conf` from the Homebrew etc folder, remove the `Example` line, then run `freshclam`.
 
 ### 2. Repo
-If they aren't already inside a clone: `gh auth login`, then `gh repo clone <owner>/halloween-reel`, then `cd` into it.
+If they aren't already inside a clone: `gh auth login`, then `gh repo clone hmle123/hyper-super-reel`, then `cd` into it.
 Then run `npm install --legacy-peer-deps`. Peer-dependency warnings are expected.
 
 ### 3. Jev key
