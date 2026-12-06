@@ -7927,8 +7927,9 @@ async function handleProcessAsset(req, res, sessionId) {
     // We'll replace input.mp4 with actual path and output.mp4 with new path
     let ffmpegArgs = command
       .replace(/^ffmpeg\s+/, '') // Remove 'ffmpeg' prefix
-      .replace(/input\.mp4|"input\.mp4"/gi, `"${asset.path}"`)
-      .replace(/output\.mp4|"output\.mp4"/gi, `"${outputPath}"`)
+      // No shell is involved (spawn), so paths must not be wrapped in literal quotes.
+      .replace(/input\.mp4|"input\.mp4"/gi, asset.path)
+      .replace(/output\.mp4|"output\.mp4"/gi, outputPath)
       .split(/\s+/)
       .filter(arg => arg.length > 0);
 
@@ -9192,6 +9193,8 @@ async function runShortsJob(session, videoAsset, jobId, opts, anthropicApiKey) {
   console.log(`[${logId}] === SHORTS GENERATOR COMPLETE (${job.clips.length} clips) ===\n`);
 }
 
+let uiReloadState = { token: 0, sessionId: null };
+
 const server = http.createServer(async (req, res) => {
   // CORS headers
   res.setHeader('Access-Control-Allow-Origin', '*');
@@ -9388,6 +9391,21 @@ const server = http.createServer(async (req, res) => {
       res.writeHead(404, { 'Content-Type': 'application/json' });
       res.end(JSON.stringify({ error: 'Session endpoint not found' }));
     }
+    return;
+  }
+
+  // UI reload signal: the MCP bumps this at the end of an editing session so
+  // the open browser tab re-loads the session's saved project from disk.
+  if (path === '/ui/state' && req.method === 'GET') {
+    res.writeHead(200, { 'Content-Type': 'application/json', 'Access-Control-Allow-Origin': '*' });
+    res.end(JSON.stringify(uiReloadState));
+    return;
+  }
+  if (path === '/ui/reload' && req.method === 'POST') {
+    const body = await parseBody(req).catch(() => ({}));
+    uiReloadState = { token: Date.now(), sessionId: body.sessionId || null };
+    res.writeHead(200, { 'Content-Type': 'application/json', 'Access-Control-Allow-Origin': '*' });
+    res.end(JSON.stringify({ success: true, ...uiReloadState }));
     return;
   }
 
