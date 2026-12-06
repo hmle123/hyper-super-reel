@@ -2,6 +2,18 @@
 
 This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
 
+## Halloween Party Reel Kit (start here)
+
+This fork adds a footage pipeline, an MCP server, and a download airlock on top of HyperEdit (see README.md).
+If the user wants to set up the kit, make a reel, get a Jev key, or set up Firefox / the airlock, follow
+`docs/halloween/CLAUDE-SETUP.md` step by step, including its ground rules on keys and footage sourcing.
+
+- `scripts/footage.js`: normalize → analyze → Jev scoring → select → order for flow → render (hard cuts)
+- `scripts/mcp-server.js`: MCP tools (`footage_*`, `jev_*`, editor/session tools); reads keys from `.dev.vars`
+- `scripts/jev.js`: plain-fetch Jev (TypeSafe System One) client
+- `tools/airlock/`: `verify_and_convert.py` + macOS launchd installer
+- `recipes/`: brief, settings and clip lists of the 2026 reel (v1, v2)
+
 ## Project Overview
 
 ClipWise (formerly HyperEdit) is an AI-powered video editor built with React 19, Remotion for motion graphics, and Cloudflare Workers for the backend. It's a Mocha platform app.

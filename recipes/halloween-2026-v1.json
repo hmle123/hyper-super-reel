@@ -1,0 +1,5361 @@
+{
+ "label": "v1 - first cut (party brief), 120 min",
+ "planId": "2026-11-05T11-21-39",
+ "createdAt": "2026-11-05T11:21:39.518Z",
+ "brief": "A Halloween party shown silently on a wall projector. Wanted: party scenes, dancing, raves and clubs, people taking or using drugs, casinos, carnivals, neon and motels, costumes, anything colourful and visually striking, plus clearly funny moments. Examples: the motel and gas station in The Doom Generation, the vampire rave in Blade, casino and carnival scenes in Fear and Loathing in Las Vegas. Avoid: sex scenes and nudity, slow dialogue, dark or murky shots, anything dull, title cards, credits and studio logos.",
+ "targetSeconds": 7200,
+ "totalSeconds": 7200,
+ "minutesPerMovie": {
+  "Fear And Loathing In Las Vegas": 35.5,
+  "Suspiria": 14.0,
+  "Beetlejuice": 13.8,
+  "House": 10.0,
+  "Climax": 9.9,
+  "Eyes Wide Shut": 9.5,
+  "The Doom Generation": 7.6,
+  "City Of God": 6.3,
+  "Enter the Void": 5.9,
+  "Fallen Angels": 4.3,
+  "Blade 1": 3.2
+ },
+ "render": {
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "audio": false,
+  "fit": "crop",
+  "cuts": "hard cuts only"
+ },
+ "clips": [
+  {
+   "movie": "Blade 1",
+   "start": 320.25,
+   "end": 330.25,
+   "dur": 10,
+   "score": 1,
+   "pinned": true
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 4880.75,
+   "end": 4890.75,
+   "dur": 10,
+   "score": 0.437
+  },
+  {
+   "movie": "Suspiria",
+   "start": 353.5,
+   "end": 363.5,
+   "dur": 10,
+   "score": 0.193
+  },
+  {
+   "movie": "Climax",
+   "start": 3221.5,
+   "end": 3231.5,
+   "dur": 10,
+   "score": 0.374
+  },
+  {
+   "movie": "Beetlejuice",
+   "start": 3828.75,
+   "end": 3843.25,
+   "dur": 14.5,
+   "score": 0.36
+  },
+  {
+   "movie": "Blade 1",
+   "start": 6244,
+   "end": 6247,
+   "dur": 3,
+   "score": 0.348
+  },
+  {
+   "movie": "Suspiria",
+   "start": 1086.5,
+   "end": 1090.75,
+   "dur": 4.25,
+   "score": 0.343
+  },
+  {
+   "movie": "House",
+   "start": 912.5,
+   "end": 922.5,
+   "dur": 10,
+   "score": 0.548
+  },
+  {
+   "movie": "Beetlejuice",
+   "start": 706.75,
+   "end": 710,
+   "dur": 3.25,
+   "score": 0.255
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 863.5,
+   "end": 878.75,
+   "dur": 15.25,
+   "score": 0.859
+  },
+  {
+   "movie": "Suspiria",
+   "start": 4716.5,
+   "end": 4726.5,
+   "dur": 10,
+   "score": 0.259
+  },
+  {
+   "movie": "Eyes Wide Shut",
+   "start": 269,
+   "end": 279,
+   "dur": 10,
+   "score": 0.457
+  },
+  {
+   "movie": "House",
+   "start": 251.75,
+   "end": 261.75,
+   "dur": 10,
+   "score": 0.282
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 2770,
+   "end": 2780,
+   "dur": 10,
+   "score": 0.549
+  },
+  {
+   "movie": "Enter the Void",
+   "start": 5978,
+   "end": 5988,
+   "dur": 10,
+   "score": 0.634
+  },
+  {
+   "movie": "Suspiria",
+   "start": 5190,
+   "end": 5200,
+   "dur": 10,
+   "score": 0.212
+  },
+  {
+   "movie": "Eyes Wide Shut",
+   "start": 389,
+   "end": 399,
+   "dur": 10,
+   "score": 0.537
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 6508.5,
+   "end": 6523.75,
+   "dur": 15.25,
+   "score": 0.502
+  },
+  {
+   "movie": "House",
+   "start": 371,
+   "end": 375.5,
+   "dur": 4.5,
+   "score": 0.276
+  },
+  {
+   "movie": "Suspiria",
+   "start": 1941.75,
+   "end": 1951.75,
+   "dur": 10,
+   "score": 0.223
+  },
+  {
+   "movie": "Climax",
+   "start": 3761.5,
+   "end": 3771.5,
+   "dur": 10,
+   "score": 0.305
+  },
+  {
+   "movie": "Enter the Void",
+   "start": 302.75,
+   "end": 312.75,
+   "dur": 10,
+   "score": 0.183
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 2570,
+   "end": 2580,
+   "dur": 10,
+   "score": 0.305
+  },
+  {
+   "movie": "Beetlejuice",
+   "start": 4732.5,
+   "end": 4742.5,
+   "dur": 10,
+   "score": 0.548
+  },
+  {
+   "movie": "Suspiria",
+   "start": 1750.25,
+   "end": 1760.25,
+   "dur": 10,
+   "score": 0.529
+  },
+  {
+   "movie": "House",
+   "start": 581.5,
+   "end": 591.25,
+   "dur": 9.75,
+   "score": 0.183
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 4702.25,
+   "end": 4712.25,
+   "dur": 10,
+   "score": 0.307
+  },
+  {
+   "movie": "Enter the Void",
+   "start": 7177.25,
+   "end": 7187.25,
+   "dur": 10,
+   "score": 0.343
+  },
+  {
+   "movie": "Fallen Angels",
+   "start": 3701.75,
+   "end": 3711.75,
+   "dur": 10,
+   "score": 0.349
+  },
+  {
+   "movie": "House",
+   "start": 1443,
+   "end": 1453,
+   "dur": 10,
+   "score": 0.37
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 5663.75,
+   "end": 5673.75,
+   "dur": 10,
+   "score": 0.355
+  },
+  {
+   "movie": "Climax",
+   "start": 3101.5,
+   "end": 3111.5,
+   "dur": 10,
+   "score": 0.415
+  },
+  {
+   "movie": "Enter the Void",
+   "start": 312.75,
+   "end": 322.75,
+   "dur": 10,
+   "score": 0.272
+  },
+  {
+   "movie": "Suspiria",
+   "start": 2021.75,
+   "end": 2031.75,
+   "dur": 10,
+   "score": 0.182
+  },
+  {
+   "movie": "The Doom Generation",
+   "start": 768.75,
+   "end": 778.75,
+   "dur": 10,
+   "score": 0.205
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 3555,
+   "end": 3566.25,
+   "dur": 11.25,
+   "score": 0.661
+  },
+  {
+   "movie": "House",
+   "start": 4806.5,
+   "end": 4816.5,
+   "dur": 10,
+   "score": 0.245
+  },
+  {
+   "movie": "Climax",
+   "start": 1020,
+   "end": 1030,
+   "dur": 10,
+   "score": 0.568
+  },
+  {
+   "movie": "The Doom Generation",
+   "start": 1379,
+   "end": 1389,
+   "dur": 10,
+   "score": 0.556
+  },
+  {
+   "movie": "Suspiria",
+   "start": 1800.75,
+   "end": 1810.75,
+   "dur": 10,
+   "score": 0.207
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 2320,
+   "end": 2330,
+   "dur": 10,
+   "score": 0.834
+  },
+  {
+   "movie": "Climax",
+   "start": 1996,
+   "end": 2006,
+   "dur": 10,
+   "score": 0.278
+  },
+  {
+   "movie": "Beetlejuice",
+   "start": 4742.5,
+   "end": 4754.75,
+   "dur": 12.25,
+   "score": 0.71
+  },
+  {
+   "movie": "Eyes Wide Shut",
+   "start": 3404.25,
+   "end": 3414.25,
+   "dur": 10,
+   "score": 0.371
+  },
+  {
+   "movie": "Blade 1",
+   "start": 360.25,
+   "end": 370.25,
+   "dur": 10,
+   "score": 1,
+   "pinned": true
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 4287.75,
+   "end": 4303,
+   "dur": 15.25,
+   "score": 0.593
+  },
+  {
+   "movie": "Beetlejuice",
+   "start": 1800.75,
+   "end": 1810.75,
+   "dur": 10,
+   "score": 0.451
+  },
+  {
+   "movie": "Climax",
+   "start": 1000,
+   "end": 1010,
+   "dur": 10,
+   "score": 0.657
+  },
+  {
+   "movie": "The Doom Generation",
+   "start": 878.75,
+   "end": 892.25,
+   "dur": 13.5,
+   "score": 0.392
+  },
+  {
+   "movie": "House",
+   "start": 1199,
+   "end": 1214.5,
+   "dur": 15.5,
+   "score": 0.358
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 2107.25,
+   "end": 2117.25,
+   "dur": 10,
+   "score": 0.642
+  },
+  {
+   "movie": "Climax",
+   "start": 3141.5,
+   "end": 3151.5,
+   "dur": 10,
+   "score": 0.731
+  },
+  {
+   "movie": "Enter the Void",
+   "start": 8689.75,
+   "end": 8699.75,
+   "dur": 10,
+   "score": 0.622
+  },
+  {
+   "movie": "The Doom Generation",
+   "start": 1934,
+   "end": 1944,
+   "dur": 10,
+   "score": 0.211
+  },
+  {
+   "movie": "Beetlejuice",
+   "start": 473,
+   "end": 486.75,
+   "dur": 13.75,
+   "score": 0.638
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 4663.5,
+   "end": 4673.5,
+   "dur": 10,
+   "score": 0.608
+  },
+  {
+   "movie": "House",
+   "start": 1473,
+   "end": 1483,
+   "dur": 10,
+   "score": 0.256
+  },
+  {
+   "movie": "Suspiria",
+   "start": 611,
+   "end": 621,
+   "dur": 10,
+   "score": 0.218
+  },
+  {
+   "movie": "Beetlejuice",
+   "start": 1441,
+   "end": 1444.25,
+   "dur": 3.25,
+   "score": 0.373
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 3376.75,
+   "end": 3391.25,
+   "dur": 14.5,
+   "score": 0.533
+  },
+  {
+   "movie": "House",
+   "start": 1453,
+   "end": 1463,
+   "dur": 10,
+   "score": 0.367
+  },
+  {
+   "movie": "Suspiria",
+   "start": 1579.25,
+   "end": 1589.25,
+   "dur": 10,
+   "score": 0.285
+  },
+  {
+   "movie": "The Doom Generation",
+   "start": 868.75,
+   "end": 878.75,
+   "dur": 10,
+   "score": 0.483
+  },
+  {
+   "movie": "Climax",
+   "start": 1030,
+   "end": 1040,
+   "dur": 10,
+   "score": 0.658
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 2187.25,
+   "end": 2197.25,
+   "dur": 10,
+   "score": 0.602
+  },
+  {
+   "movie": "Fallen Angels",
+   "start": 2785,
+   "end": 2795,
+   "dur": 10,
+   "score": 0.265
+  },
+  {
+   "movie": "Enter the Void",
+   "start": 282.75,
+   "end": 292.75,
+   "dur": 10,
+   "score": 0.204
+  },
+  {
+   "movie": "Climax",
+   "start": 2169,
+   "end": 2179,
+   "dur": 10,
+   "score": 0.23
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 2490,
+   "end": 2500,
+   "dur": 10,
+   "score": 0.328
+  },
+  {
+   "movie": "The Doom Generation",
+   "start": 1369,
+   "end": 1379,
+   "dur": 10,
+   "score": 0.382
+  },
+  {
+   "movie": "Eyes Wide Shut",
+   "start": 665,
+   "end": 675,
+   "dur": 10,
+   "score": 0.574
+  },
+  {
+   "movie": "Beetlejuice",
+   "start": 1437,
+   "end": 1441,
+   "dur": 4,
+   "score": 0.336
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 4633.5,
+   "end": 4643.5,
+   "dur": 10,
+   "score": 0.366
+  },
+  {
+   "movie": "Suspiria",
+   "start": 1723.75,
+   "end": 1727.5,
+   "dur": 3.75,
+   "score": 0.403
+  },
+  {
+   "movie": "Climax",
+   "start": 1320,
+   "end": 1330,
+   "dur": 10,
+   "score": 0.281
+  },
+  {
+   "movie": "Eyes Wide Shut",
+   "start": 625,
+   "end": 635,
+   "dur": 10,
+   "score": 0.337
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 1441.25,
+   "end": 1454.5,
+   "dur": 13.25,
+   "score": 0.673
+  },
+  {
+   "movie": "House",
+   "start": 816.25,
+   "end": 826.25,
+   "dur": 10,
+   "score": 0.17
+  },
+  {
+   "movie": "Fallen Angels",
+   "start": 5404.5,
+   "end": 5414.5,
+   "dur": 10,
+   "score": 0.281
+  },
+  {
+   "movie": "Suspiria",
+   "start": 1146.5,
+   "end": 1156.5,
+   "dur": 10,
+   "score": 0.484
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 5653.75,
+   "end": 5663.75,
+   "dur": 10,
+   "score": 0.857
+  },
+  {
+   "movie": "The Doom Generation",
+   "start": 3081.25,
+   "end": 3091.25,
+   "dur": 10,
+   "score": 0.206
+  },
+  {
+   "movie": "Climax",
+   "start": 1413.5,
+   "end": 1427,
+   "dur": 13.5,
+   "score": 0.197
+  },
+  {
+   "movie": "Enter the Void",
+   "start": 2052.25,
+   "end": 2062.25,
+   "dur": 10,
+   "score": 0.189
+  },
+  {
+   "movie": "House",
+   "start": 899.25,
+   "end": 912.5,
+   "dur": 13.25,
+   "score": 0.296
+  },
+  {
+   "movie": "The Doom Generation",
+   "start": 1337.5,
+   "end": 1341.25,
+   "dur": 3.75,
+   "score": 0.375
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 3877.5,
+   "end": 3885.25,
+   "dur": 7.75,
+   "score": 0.393
+  },
+  {
+   "movie": "Suspiria",
+   "start": 2591.25,
+   "end": 2601.25,
+   "dur": 10,
+   "score": 0.247
+  },
+  {
+   "movie": "Blade 1",
+   "start": 4142.75,
+   "end": 4154.75,
+   "dur": 12,
+   "score": 0.615
+  },
+  {
+   "movie": "House",
+   "start": 526.25,
+   "end": 530.25,
+   "dur": 4,
+   "score": 0.202
+  },
+  {
+   "movie": "Beetlejuice",
+   "start": 1424.25,
+   "end": 1427.75,
+   "dur": 3.5,
+   "score": 0.606
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 4033.5,
+   "end": 4039.25,
+   "dur": 5.75,
+   "score": 0.3
+  },
+  {
+   "movie": "City Of God",
+   "start": 2856.25,
+   "end": 2861,
+   "dur": 4.75,
+   "score": 0.216
+  },
+  {
+   "movie": "Enter the Void",
+   "start": 3078.25,
+   "end": 3088.25,
+   "dur": 10,
+   "score": 0.52
+  },
+  {
+   "movie": "House",
+   "start": 3811.75,
+   "end": 3821.75,
+   "dur": 10,
+   "score": 0.202
+  },
+  {
+   "movie": "Blade 1",
+   "start": 4329.75,
+   "end": 4339.75,
+   "dur": 10,
+   "score": 0.409
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 1964.5,
+   "end": 1974.5,
+   "dur": 10,
+   "score": 0.862
+  },
+  {
+   "movie": "Enter the Void",
+   "start": 8679.75,
+   "end": 8689.75,
+   "dur": 10,
+   "score": 0.501
+  },
+  {
+   "movie": "Climax",
+   "start": 3151.5,
+   "end": 3161.5,
+   "dur": 10,
+   "score": 0.58
+  },
+  {
+   "movie": "Fallen Angels",
+   "start": 2374.5,
+   "end": 2384.5,
+   "dur": 10,
+   "score": 0.263
+  },
+  {
+   "movie": "Suspiria",
+   "start": 862,
+   "end": 872,
+   "dur": 10,
+   "score": 0.269
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 5573.75,
+   "end": 5583.75,
+   "dur": 10,
+   "score": 0.493
+  },
+  {
+   "movie": "Enter the Void",
+   "start": 602.75,
+   "end": 612.75,
+   "dur": 10,
+   "score": 0.26
+  },
+  {
+   "movie": "Climax",
+   "start": 2126.5,
+   "end": 2136.5,
+   "dur": 10,
+   "score": 0.797
+  },
+  {
+   "movie": "Fallen Angels",
+   "start": 4586.25,
+   "end": 4596.25,
+   "dur": 10,
+   "score": 0.255
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 2500,
+   "end": 2510,
+   "dur": 10,
+   "score": 0.207
+  },
+  {
+   "movie": "The Doom Generation",
+   "start": 1389,
+   "end": 1399,
+   "dur": 10,
+   "score": 0.439
+  },
+  {
+   "movie": "Climax",
+   "start": 780,
+   "end": 790,
+   "dur": 10,
+   "score": 0.651
+  },
+  {
+   "movie": "Suspiria",
+   "start": 100,
+   "end": 119.25,
+   "dur": 19.25,
+   "score": 0.333
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 4840.75,
+   "end": 4850.75,
+   "dur": 10,
+   "score": 0.457
+  },
+  {
+   "movie": "City Of God",
+   "start": 2610.75,
+   "end": 2619.25,
+   "dur": 8.5,
+   "score": 0.309
+  },
+  {
+   "movie": "The Doom Generation",
+   "start": 1286.75,
+   "end": 1289.75,
+   "dur": 3,
+   "score": 0.445
+  },
+  {
+   "movie": "House",
+   "start": 846.25,
+   "end": 856.25,
+   "dur": 10,
+   "score": 0.294
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 5099.25,
+   "end": 5109.25,
+   "dur": 10,
+   "score": 0.367
+  },
+  {
+   "movie": "Fallen Angels",
+   "start": 1284.25,
+   "end": 1288.25,
+   "dur": 4,
+   "score": 0.403
+  },
+  {
+   "movie": "Eyes Wide Shut",
+   "start": 715,
+   "end": 725,
+   "dur": 10,
+   "score": 0.408
+  },
+  {
+   "movie": "Climax",
+   "start": 1350,
+   "end": 1360,
+   "dur": 10,
+   "score": 0.528
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 2790,
+   "end": 2800,
+   "dur": 10,
+   "score": 0.348
+  },
+  {
+   "movie": "House",
+   "start": 322,
+   "end": 332,
+   "dur": 10,
+   "score": 0.24
+  },
+  {
+   "movie": "Suspiria",
+   "start": 1512.5,
+   "end": 1522.5,
+   "dur": 10,
+   "score": 0.248
+  },
+  {
+   "movie": "Eyes Wide Shut",
+   "start": 505,
+   "end": 515,
+   "dur": 10,
+   "score": 0.265
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 1421.25,
+   "end": 1431.25,
+   "dur": 10,
+   "score": 0.473
+  },
+  {
+   "movie": "The Doom Generation",
+   "start": 838.75,
+   "end": 848.75,
+   "dur": 10,
+   "score": 0.362
+  },
+  {
+   "movie": "Climax",
+   "start": 760,
+   "end": 770,
+   "dur": 10,
+   "score": 0.758
+  },
+  {
+   "movie": "House",
+   "start": 154.5,
+   "end": 164.5,
+   "dur": 10,
+   "score": 0.265
+  },
+  {
+   "movie": "Beetlejuice",
+   "start": 3738.75,
+   "end": 3748.75,
+   "dur": 10,
+   "score": 0.385
+  },
+  {
+   "movie": "Blade 1",
+   "start": 350.25,
+   "end": 360.25,
+   "dur": 10,
+   "score": 1,
+   "pinned": true
+  },
+  {
+   "movie": "Climax",
+   "start": 1654.75,
+   "end": 1664.75,
+   "dur": 10,
+   "score": 0.269
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 2780,
+   "end": 2790,
+   "dur": 10,
+   "score": 0.286
+  },
+  {
+   "movie": "Fallen Angels",
+   "start": 4666.25,
+   "end": 4676.25,
+   "dur": 10,
+   "score": 0.262
+  },
+  {
+   "movie": "Beetlejuice",
+   "start": 1998.25,
+   "end": 2008.25,
+   "dur": 10,
+   "score": 0.246
+  },
+  {
+   "movie": "Climax",
+   "start": 1200,
+   "end": 1210,
+   "dur": 10,
+   "score": 0.481
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 2280,
+   "end": 2290,
+   "dur": 10,
+   "score": 0.728
+  },
+  {
+   "movie": "Eyes Wide Shut",
+   "start": 645,
+   "end": 655,
+   "dur": 10,
+   "score": 0.409
+  },
+  {
+   "movie": "Suspiria",
+   "start": 1715.75,
+   "end": 1720.75,
+   "dur": 5,
+   "score": 0.329
+  },
+  {
+   "movie": "The Doom Generation",
+   "start": 629,
+   "end": 632.25,
+   "dur": 3.25,
+   "score": 0.272
+  },
+  {
+   "movie": "City Of God",
+   "start": 3061.5,
+   "end": 3067.75,
+   "dur": 6.25,
+   "score": 0.272
+  },
+  {
+   "movie": "Fallen Angels",
+   "start": 4596.25,
+   "end": 4606.25,
+   "dur": 10,
+   "score": 0.21
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 2540,
+   "end": 2550,
+   "dur": 10,
+   "score": 0.228
+  },
+  {
+   "movie": "Climax",
+   "start": 2006,
+   "end": 2023.5,
+   "dur": 17.5,
+   "score": 0.286
+  },
+  {
+   "movie": "Suspiria",
+   "start": 1740.25,
+   "end": 1750.25,
+   "dur": 10,
+   "score": 0.424
+  },
+  {
+   "movie": "House",
+   "start": 231.75,
+   "end": 241.75,
+   "dur": 10,
+   "score": 0.384
+  },
+  {
+   "movie": "Eyes Wide Shut",
+   "start": 725,
+   "end": 735,
+   "dur": 10,
+   "score": 0.359
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 4673.5,
+   "end": 4683.5,
+   "dur": 10,
+   "score": 0.482
+  },
+  {
+   "movie": "Suspiria",
+   "start": 4696.5,
+   "end": 4706.5,
+   "dur": 10,
+   "score": 0.351
+  },
+  {
+   "movie": "The Doom Generation",
+   "start": 3363.5,
+   "end": 3376,
+   "dur": 12.5,
+   "score": 0.299
+  },
+  {
+   "movie": "House",
+   "start": 332,
+   "end": 346.5,
+   "dur": 14.5,
+   "score": 0.216
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 5975.25,
+   "end": 5994,
+   "dur": 18.75,
+   "score": 0.764
+  },
+  {
+   "movie": "Beetlejuice",
+   "start": 5053.25,
+   "end": 5059.25,
+   "dur": 6,
+   "score": 0.568
+  },
+  {
+   "movie": "Eyes Wide Shut",
+   "start": 3384.25,
+   "end": 3394.25,
+   "dur": 10,
+   "score": 0.363
+  },
+  {
+   "movie": "Climax",
+   "start": 1080,
+   "end": 1090,
+   "dur": 10,
+   "score": 0.613
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 2080,
+   "end": 2097.25,
+   "dur": 17.25,
+   "score": 0.83
+  },
+  {
+   "movie": "House",
+   "start": 1337.5,
+   "end": 1353,
+   "dur": 15.5,
+   "score": 0.413
+  },
+  {
+   "movie": "The Doom Generation",
+   "start": 3266.5,
+   "end": 3285.75,
+   "dur": 19.25,
+   "score": 0.208
+  },
+  {
+   "movie": "Suspiria",
+   "start": 1467.25,
+   "end": 1477,
+   "dur": 9.75,
+   "score": 0.288
+  },
+  {
+   "movie": "Climax",
+   "start": 950,
+   "end": 960,
+   "dur": 10,
+   "score": 0.28
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 2014.5,
+   "end": 2030,
+   "dur": 15.5,
+   "score": 0.819
+  },
+  {
+   "movie": "House",
+   "start": 1463,
+   "end": 1473,
+   "dur": 10,
+   "score": 0.368
+  },
+  {
+   "movie": "The Doom Generation",
+   "start": 1872.75,
+   "end": 1880.25,
+   "dur": 7.5,
+   "score": 0.301
+  },
+  {
+   "movie": "Climax",
+   "start": 2216.5,
+   "end": 2226.5,
+   "dur": 10,
+   "score": 0.67
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 1144.75,
+   "end": 1154.75,
+   "dur": 10,
+   "score": 0.702
+  },
+  {
+   "movie": "Beetlejuice",
+   "start": 3098.75,
+   "end": 3108.75,
+   "dur": 10,
+   "score": 0.352
+  },
+  {
+   "movie": "House",
+   "start": 1910.5,
+   "end": 1917.25,
+   "dur": 6.75,
+   "score": 0.216
+  },
+  {
+   "movie": "Enter the Void",
+   "start": 6897.5,
+   "end": 6908,
+   "dur": 10.5,
+   "score": 0.401
+  },
+  {
+   "movie": "City Of God",
+   "start": 1864.5,
+   "end": 1869.25,
+   "dur": 4.75,
+   "score": 0.18
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 134.25,
+   "end": 142.25,
+   "dur": 8,
+   "score": 0.433
+  },
+  {
+   "movie": "Fallen Angels",
+   "start": 567.75,
+   "end": 573.25,
+   "dur": 5.5,
+   "score": 0.218
+  },
+  {
+   "movie": "Enter the Void",
+   "start": 2042.25,
+   "end": 2052.25,
+   "dur": 10,
+   "score": 0.377
+  },
+  {
+   "movie": "Climax",
+   "start": 930,
+   "end": 940,
+   "dur": 10,
+   "score": 0.437
+  },
+  {
+   "movie": "Eyes Wide Shut",
+   "start": 615,
+   "end": 625,
+   "dur": 10,
+   "score": 0.352
+  },
+  {
+   "movie": "Suspiria",
+   "start": 1981.75,
+   "end": 1991.75,
+   "dur": 10,
+   "score": 0.268
+  },
+  {
+   "movie": "House",
+   "start": 241.75,
+   "end": 251.75,
+   "dur": 10,
+   "score": 0.344
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 4712.25,
+   "end": 4727.5,
+   "dur": 15.25,
+   "score": 0.612
+  },
+  {
+   "movie": "The Doom Generation",
+   "start": 1295.25,
+   "end": 1300.25,
+   "dur": 5,
+   "score": 0.356
+  },
+  {
+   "movie": "Suspiria",
+   "start": 2630.25,
+   "end": 2642,
+   "dur": 11.75,
+   "score": 0.376
+  },
+  {
+   "movie": "House",
+   "start": 922.5,
+   "end": 932.5,
+   "dur": 10,
+   "score": 0.493
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 1381.25,
+   "end": 1391.25,
+   "dur": 10,
+   "score": 0.397
+  },
+  {
+   "movie": "City Of God",
+   "start": 326.5,
+   "end": 342,
+   "dur": 15.5,
+   "score": 0.318
+  },
+  {
+   "movie": "Beetlejuice",
+   "start": 752.25,
+   "end": 757.5,
+   "dur": 5.25,
+   "score": 0.255
+  },
+  {
+   "movie": "Enter the Void",
+   "start": 6708.75,
+   "end": 6718.75,
+   "dur": 10,
+   "score": 0.405
+  },
+  {
+   "movie": "Fallen Angels",
+   "start": 2428.75,
+   "end": 2434.25,
+   "dur": 5.5,
+   "score": 0.511
+  },
+  {
+   "movie": "Climax",
+   "start": 1300,
+   "end": 1310,
+   "dur": 10,
+   "score": 0.355
+  },
+  {
+   "movie": "Suspiria",
+   "start": 5429.75,
+   "end": 5439.75,
+   "dur": 10,
+   "score": 0.193
+  },
+  {
+   "movie": "Beetlejuice",
+   "start": 1978.5,
+   "end": 1995,
+   "dur": 16.5,
+   "score": 0.423
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 574.25,
+   "end": 584.25,
+   "dur": 10,
+   "score": 0.484
+  },
+  {
+   "movie": "House",
+   "start": 1283.75,
+   "end": 1293.75,
+   "dur": 10,
+   "score": 0.334
+  },
+  {
+   "movie": "Suspiria",
+   "start": 2011.75,
+   "end": 2021.75,
+   "dur": 10,
+   "score": 0.365
+  },
+  {
+   "movie": "Climax",
+   "start": 1190,
+   "end": 1200,
+   "dur": 10,
+   "score": 0.74
+  },
+  {
+   "movie": "The Doom Generation",
+   "start": 1283.5,
+   "end": 1286.75,
+   "dur": 3.25,
+   "score": 0.218
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 1576,
+   "end": 1581.25,
+   "dur": 5.25,
+   "score": 0.506
+  },
+  {
+   "movie": "House",
+   "start": 884.75,
+   "end": 899.25,
+   "dur": 14.5,
+   "score": 0.395
+  },
+  {
+   "movie": "Beetlejuice",
+   "start": 1938.5,
+   "end": 1948.5,
+   "dur": 10,
+   "score": 0.673
+  },
+  {
+   "movie": "Eyes Wide Shut",
+   "start": 555,
+   "end": 565,
+   "dur": 10,
+   "score": 0.301
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 3762.75,
+   "end": 3776.25,
+   "dur": 13.5,
+   "score": 0.316
+  },
+  {
+   "movie": "Suspiria",
+   "start": 1239.75,
+   "end": 1249.75,
+   "dur": 10,
+   "score": 0.316
+  },
+  {
+   "movie": "Fallen Angels",
+   "start": 5414.5,
+   "end": 5424.5,
+   "dur": 10,
+   "score": 0.207
+  },
+  {
+   "movie": "Beetlejuice",
+   "start": 1948.5,
+   "end": 1958.5,
+   "dur": 10,
+   "score": 0.56
+  },
+  {
+   "movie": "Climax",
+   "start": 1360,
+   "end": 1373.5,
+   "dur": 13.5,
+   "score": 0.494
+  },
+  {
+   "movie": "Enter the Void",
+   "start": 6738.75,
+   "end": 6748.75,
+   "dur": 10,
+   "score": 0.19
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 1743.5,
+   "end": 1753.5,
+   "dur": 10,
+   "score": 0.587
+  },
+  {
+   "movie": "Eyes Wide Shut",
+   "start": 289,
+   "end": 299,
+   "dur": 10,
+   "score": 0.28
+  },
+  {
+   "movie": "Climax",
+   "start": 1310,
+   "end": 1320,
+   "dur": 10,
+   "score": 0.368
+  },
+  {
+   "movie": "Enter the Void",
+   "start": 4772,
+   "end": 4782,
+   "dur": 10,
+   "score": 0.196
+  },
+  {
+   "movie": "Suspiria",
+   "start": 892,
+   "end": 902,
+   "dur": 10,
+   "score": 0.273
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 5563.75,
+   "end": 5573.75,
+   "dur": 10,
+   "score": 0.514
+  },
+  {
+   "movie": "Eyes Wide Shut",
+   "start": 635,
+   "end": 645,
+   "dur": 10,
+   "score": 0.404
+  },
+  {
+   "movie": "Climax",
+   "start": 1340,
+   "end": 1350,
+   "dur": 10,
+   "score": 0.235
+  },
+  {
+   "movie": "Suspiria",
+   "start": 2121.75,
+   "end": 2131.75,
+   "dur": 10,
+   "score": 0.507
+  },
+  {
+   "movie": "The Doom Generation",
+   "start": 1289.75,
+   "end": 1295.25,
+   "dur": 5.5,
+   "score": 0.402
+  },
+  {
+   "movie": "Beetlejuice",
+   "start": 3198.75,
+   "end": 3208.75,
+   "dur": 10,
+   "score": 0.316
+  },
+  {
+   "movie": "Blade 1",
+   "start": 310.25,
+   "end": 320.25,
+   "dur": 10,
+   "score": 1,
+   "pinned": true
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 4870.75,
+   "end": 4880.75,
+   "dur": 10,
+   "score": 0.436
+  },
+  {
+   "movie": "Suspiria",
+   "start": 1052.75,
+   "end": 1064,
+   "dur": 11.25,
+   "score": 0.344
+  },
+  {
+   "movie": "Eyes Wide Shut",
+   "start": 3485.25,
+   "end": 3495.25,
+   "dur": 10,
+   "score": 0.302
+  },
+  {
+   "movie": "Beetlejuice",
+   "start": 3258.75,
+   "end": 3268.75,
+   "dur": 10,
+   "score": 0.297
+  },
+  {
+   "movie": "House",
+   "start": 3226,
+   "end": 3236.5,
+   "dur": 10.5,
+   "score": 0.44
+  },
+  {
+   "movie": "The Doom Generation",
+   "start": 632.25,
+   "end": 636.75,
+   "dur": 4.5,
+   "score": 0.216
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 546.25,
+   "end": 560.5,
+   "dur": 14.25,
+   "score": 0.646
+  },
+  {
+   "movie": "Suspiria",
+   "start": 1477,
+   "end": 1483.25,
+   "dur": 6.25,
+   "score": 0.416
+  },
+  {
+   "movie": "Beetlejuice",
+   "start": 1427.75,
+   "end": 1437,
+   "dur": 9.25,
+   "score": 0.334
+  },
+  {
+   "movie": "House",
+   "start": 544,
+   "end": 554,
+   "dur": 10,
+   "score": 0.295
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 1391.25,
+   "end": 1401.25,
+   "dur": 10,
+   "score": 0.491
+  },
+  {
+   "movie": "Suspiria",
+   "start": 1669.25,
+   "end": 1687.5,
+   "dur": 18.25,
+   "score": 0.456
+  },
+  {
+   "movie": "Fallen Angels",
+   "start": 5246.25,
+   "end": 5259.25,
+   "dur": 13,
+   "score": 0.17
+  },
+  {
+   "movie": "The Doom Generation",
+   "start": 696.75,
+   "end": 701.5,
+   "dur": 4.75,
+   "score": 0.219
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 1401.25,
+   "end": 1411.25,
+   "dur": 10,
+   "score": 0.553
+  },
+  {
+   "movie": "House",
+   "start": 1159.25,
+   "end": 1175.5,
+   "dur": 16.25,
+   "score": 0.638
+  },
+  {
+   "movie": "City Of God",
+   "start": 1887.75,
+   "end": 1897,
+   "dur": 9.25,
+   "score": 0.397
+  },
+  {
+   "movie": "Beetlejuice",
+   "start": 1330.75,
+   "end": 1337,
+   "dur": 6.25,
+   "score": 0.306
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 247.5,
+   "end": 261,
+   "dur": 13.5,
+   "score": 0.479
+  },
+  {
+   "movie": "House",
+   "start": 591.25,
+   "end": 595.25,
+   "dur": 4,
+   "score": 0.21
+  },
+  {
+   "movie": "The Doom Generation",
+   "start": 1306.75,
+   "end": 1311.75,
+   "dur": 5,
+   "score": 0.534
+  },
+  {
+   "movie": "Suspiria",
+   "start": 1788,
+   "end": 1800.75,
+   "dur": 12.75,
+   "score": 0.256
+  },
+  {
+   "movie": "Climax",
+   "start": 700,
+   "end": 710,
+   "dur": 10,
+   "score": 0.724
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 2300,
+   "end": 2310,
+   "dur": 10,
+   "score": 0.735
+  },
+  {
+   "movie": "Enter the Void",
+   "start": 6460,
+   "end": 6470,
+   "dur": 10,
+   "score": 0.183
+  },
+  {
+   "movie": "Fallen Angels",
+   "start": 2414.5,
+   "end": 2428.75,
+   "dur": 14.25,
+   "score": 0.387
+  },
+  {
+   "movie": "Climax",
+   "start": 2276.5,
+   "end": 2286.5,
+   "dur": 10,
+   "score": 0.787
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 2157.25,
+   "end": 2167.25,
+   "dur": 10,
+   "score": 0.607
+  },
+  {
+   "movie": "Suspiria",
+   "start": 5229.5,
+   "end": 5239.5,
+   "dur": 10,
+   "score": 0.216
+  },
+  {
+   "movie": "House",
+   "start": 4796.5,
+   "end": 4806.5,
+   "dur": 10,
+   "score": 0.2
+  },
+  {
+   "movie": "Climax",
+   "start": 1879,
+   "end": 1897.75,
+   "dur": 18.75,
+   "score": 0.193
+  },
+  {
+   "movie": "Eyes Wide Shut",
+   "start": 3344.25,
+   "end": 3354.25,
+   "dur": 10,
+   "score": 0.218
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 3621,
+   "end": 3627.25,
+   "dur": 6.25,
+   "score": 0.479
+  },
+  {
+   "movie": "House",
+   "start": 144.5,
+   "end": 154.5,
+   "dur": 10,
+   "score": 0.345
+  },
+  {
+   "movie": "Climax",
+   "start": 1664.75,
+   "end": 1674.75,
+   "dur": 10,
+   "score": 0.249
+  },
+  {
+   "movie": "Beetlejuice",
+   "start": 4202.75,
+   "end": 4212.75,
+   "dur": 10,
+   "score": 0.32
+  },
+  {
+   "movie": "Blade 1",
+   "start": 1138,
+   "end": 1142.5,
+   "dur": 4.5,
+   "score": 0.171
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 4513.75,
+   "end": 4526.75,
+   "dur": 13,
+   "score": 0.66
+  },
+  {
+   "movie": "Suspiria",
+   "start": 2578,
+   "end": 2591.25,
+   "dur": 13.25,
+   "score": 0.273
+  },
+  {
+   "movie": "The Doom Generation",
+   "start": 1323.5,
+   "end": 1328.5,
+   "dur": 5,
+   "score": 0.315
+  },
+  {
+   "movie": "House",
+   "start": 932.5,
+   "end": 943.5,
+   "dur": 11,
+   "score": 0.522
+  },
+  {
+   "movie": "Blade 1",
+   "start": 397.75,
+   "end": 407.75,
+   "dur": 10,
+   "score": 1,
+   "pinned": true
+  },
+  {
+   "movie": "Beetlejuice",
+   "start": 4722.5,
+   "end": 4732.5,
+   "dur": 10,
+   "score": 0.277
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 3170,
+   "end": 3180,
+   "dur": 10,
+   "score": 0.607
+  },
+  {
+   "movie": "Fallen Angels",
+   "start": 3681.75,
+   "end": 3691.75,
+   "dur": 10,
+   "score": 0.216
+  },
+  {
+   "movie": "House",
+   "start": 1382,
+   "end": 1390.75,
+   "dur": 8.75,
+   "score": 0.395
+  },
+  {
+   "movie": "Beetlejuice",
+   "start": 1693.5,
+   "end": 1706.25,
+   "dur": 12.75,
+   "score": 0.22
+  },
+  {
+   "movie": "Climax",
+   "start": 3161.5,
+   "end": 3171.5,
+   "dur": 10,
+   "score": 0.661
+  },
+  {
+   "movie": "Enter the Void",
+   "start": 7101.75,
+   "end": 7111.75,
+   "dur": 10,
+   "score": 0.226
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 2177.25,
+   "end": 2187.25,
+   "dur": 10,
+   "score": 0.641
+  },
+  {
+   "movie": "Beetlejuice",
+   "start": 3758.75,
+   "end": 3768.75,
+   "dur": 10,
+   "score": 0.359
+  },
+  {
+   "movie": "Fallen Angels",
+   "start": 2565,
+   "end": 2575,
+   "dur": 10,
+   "score": 0.194
+  },
+  {
+   "movie": "Climax",
+   "start": 3211.5,
+   "end": 3221.5,
+   "dur": 10,
+   "score": 0.62
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 1164.75,
+   "end": 1174.75,
+   "dur": 10,
+   "score": 0.571
+  },
+  {
+   "movie": "Beetlejuice",
+   "start": 1968.5,
+   "end": 1978.5,
+   "dur": 10,
+   "score": 0.284
+  },
+  {
+   "movie": "Enter the Void",
+   "start": 6728.75,
+   "end": 6738.75,
+   "dur": 10,
+   "score": 0.389
+  },
+  {
+   "movie": "Climax",
+   "start": 1330,
+   "end": 1340,
+   "dur": 10,
+   "score": 0.301
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 1934.5,
+   "end": 1944.5,
+   "dur": 10,
+   "score": 0.782
+  },
+  {
+   "movie": "Eyes Wide Shut",
+   "start": 695,
+   "end": 705,
+   "dur": 10,
+   "score": 0.342
+  },
+  {
+   "movie": "Suspiria",
+   "start": 1166.5,
+   "end": 1176.5,
+   "dur": 10,
+   "score": 0.441
+  },
+  {
+   "movie": "Beetlejuice",
+   "start": 1064.75,
+   "end": 1083.5,
+   "dur": 18.75,
+   "score": 0.251
+  },
+  {
+   "movie": "Enter the Void",
+   "start": 4286.75,
+   "end": 4300.75,
+   "dur": 14,
+   "score": 0.499
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 5623.75,
+   "end": 5633.75,
+   "dur": 10,
+   "score": 0.396
+  },
+  {
+   "movie": "Suspiria",
+   "start": 5239.5,
+   "end": 5249.5,
+   "dur": 10,
+   "score": 0.189
+  },
+  {
+   "movie": "Climax",
+   "start": 2236.5,
+   "end": 2246.5,
+   "dur": 10,
+   "score": 0.572
+  },
+  {
+   "movie": "Beetlejuice",
+   "start": 3778.75,
+   "end": 3788.75,
+   "dur": 10,
+   "score": 0.377
+  },
+  {
+   "movie": "House",
+   "start": 164.5,
+   "end": 174.5,
+   "dur": 10,
+   "score": 0.169
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 2127.25,
+   "end": 2137.25,
+   "dur": 10,
+   "score": 0.785
+  },
+  {
+   "movie": "Eyes Wide Shut",
+   "start": 3995.75,
+   "end": 4005.75,
+   "dur": 10,
+   "score": 0.636
+  },
+  {
+   "movie": "Beetlejuice",
+   "start": 3108.75,
+   "end": 3118.75,
+   "dur": 10,
+   "score": 0.233
+  },
+  {
+   "movie": "Climax",
+   "start": 3241.5,
+   "end": 3251.5,
+   "dur": 10,
+   "score": 0.173
+  },
+  {
+   "movie": "Suspiria",
+   "start": 2131.75,
+   "end": 2141.75,
+   "dur": 10,
+   "score": 0.341
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 142.25,
+   "end": 146,
+   "dur": 3.75,
+   "score": 0.328
+  },
+  {
+   "movie": "House",
+   "start": 2057.25,
+   "end": 2067.25,
+   "dur": 10,
+   "score": 0.196
+  },
+  {
+   "movie": "The Doom Generation",
+   "start": 636.75,
+   "end": 646.5,
+   "dur": 9.75,
+   "score": 0.269
+  },
+  {
+   "movie": "Suspiria",
+   "start": 3018.75,
+   "end": 3028.75,
+   "dur": 10,
+   "score": 0.85
+  },
+  {
+   "movie": "Beetlejuice",
+   "start": 3318.75,
+   "end": 3328.75,
+   "dur": 10,
+   "score": 0.209
+  },
+  {
+   "movie": "Climax",
+   "start": 1050,
+   "end": 1060,
+   "dur": 10,
+   "score": 0.495
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 1303.75,
+   "end": 1313.75,
+   "dur": 10,
+   "score": 0.556
+  },
+  {
+   "movie": "Enter the Void",
+   "start": 8669.75,
+   "end": 8679.75,
+   "dur": 10,
+   "score": 0.24
+  },
+  {
+   "movie": "Suspiria",
+   "start": 882,
+   "end": 892,
+   "dur": 10,
+   "score": 0.255
+  },
+  {
+   "movie": "City Of God",
+   "start": 3058.25,
+   "end": 3061.5,
+   "dur": 3.25,
+   "score": 0.216
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 4402,
+   "end": 4412.25,
+   "dur": 10.25,
+   "score": 0.7
+  },
+  {
+   "movie": "Eyes Wide Shut",
+   "start": 1124,
+   "end": 1134,
+   "dur": 10,
+   "score": 0.272
+  },
+  {
+   "movie": "House",
+   "start": 375.5,
+   "end": 380,
+   "dur": 4.5,
+   "score": 0.215
+  },
+  {
+   "movie": "City Of God",
+   "start": 2937.5,
+   "end": 2940.75,
+   "dur": 3.25,
+   "score": 0.35
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 878.75,
+   "end": 892,
+   "dur": 13.25,
+   "score": 0.788
+  },
+  {
+   "movie": "Climax",
+   "start": 2179,
+   "end": 2189,
+   "dur": 10,
+   "score": 0.303
+  },
+  {
+   "movie": "Suspiria",
+   "start": 2001.75,
+   "end": 2011.75,
+   "dur": 10,
+   "score": 0.171
+  },
+  {
+   "movie": "Enter the Void",
+   "start": 6006,
+   "end": 6011.25,
+   "dur": 5.25,
+   "score": 0.221
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 150.25,
+   "end": 154.25,
+   "dur": 4,
+   "score": 0.497
+  },
+  {
+   "movie": "Climax",
+   "start": 1060,
+   "end": 1070,
+   "dur": 10,
+   "score": 0.575
+  },
+  {
+   "movie": "Suspiria",
+   "start": 5067.25,
+   "end": 5073,
+   "dur": 5.75,
+   "score": 0.194
+  },
+  {
+   "movie": "House",
+   "start": 1410.75,
+   "end": 1424.5,
+   "dur": 13.75,
+   "score": 0.436
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 5333.75,
+   "end": 5343.75,
+   "dur": 10,
+   "score": 0.685
+  },
+  {
+   "movie": "Eyes Wide Shut",
+   "start": 319,
+   "end": 329,
+   "dur": 10,
+   "score": 0.358
+  },
+  {
+   "movie": "Beetlejuice",
+   "start": 1995,
+   "end": 1998.25,
+   "dur": 3.25,
+   "score": 0.259
+  },
+  {
+   "movie": "Enter the Void",
+   "start": 7167.25,
+   "end": 7177.25,
+   "dur": 10,
+   "score": 0.573
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 5613.75,
+   "end": 5623.75,
+   "dur": 10,
+   "score": 0.568
+  },
+  {
+   "movie": "Suspiria",
+   "start": 1156.5,
+   "end": 1166.5,
+   "dur": 10,
+   "score": 0.511
+  },
+  {
+   "movie": "Fallen Angels",
+   "start": 5424.5,
+   "end": 5434.5,
+   "dur": 10,
+   "score": 0.233
+  },
+  {
+   "movie": "Eyes Wide Shut",
+   "start": 3299.5,
+   "end": 3309.5,
+   "dur": 10,
+   "score": 0.243
+  },
+  {
+   "movie": "The Doom Generation",
+   "start": 3341.75,
+   "end": 3353.5,
+   "dur": 11.75,
+   "score": 0.204
+  },
+  {
+   "movie": "Suspiria",
+   "start": 1209.75,
+   "end": 1219.75,
+   "dur": 10,
+   "score": 0.661
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 4262.5,
+   "end": 4266.5,
+   "dur": 4,
+   "score": 0.694
+  },
+  {
+   "movie": "House",
+   "start": 1526,
+   "end": 1536,
+   "dur": 10,
+   "score": 0.383
+  },
+  {
+   "movie": "Fallen Angels",
+   "start": 2315.5,
+   "end": 2325.5,
+   "dur": 10,
+   "score": 0.307
+  },
+  {
+   "movie": "Climax",
+   "start": 2189,
+   "end": 2199,
+   "dur": 10,
+   "score": 0.205
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 4352,
+   "end": 4362,
+   "dur": 10,
+   "score": 0.444
+  },
+  {
+   "movie": "The Doom Generation",
+   "start": 594.5,
+   "end": 602,
+   "dur": 7.5,
+   "score": 0.227
+  },
+  {
+   "movie": "Suspiria",
+   "start": 1727.5,
+   "end": 1740.25,
+   "dur": 12.75,
+   "score": 0.627
+  },
+  {
+   "movie": "Climax",
+   "start": 1280,
+   "end": 1290,
+   "dur": 10,
+   "score": 0.538
+  },
+  {
+   "movie": "Beetlejuice",
+   "start": 3788.75,
+   "end": 3798.75,
+   "dur": 10,
+   "score": 0.197
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 3210,
+   "end": 3220,
+   "dur": 10,
+   "score": 0.48
+  },
+  {
+   "movie": "Blade 1",
+   "start": 407.75,
+   "end": 417.75,
+   "dur": 10,
+   "score": 1,
+   "pinned": true
+  },
+  {
+   "movie": "Eyes Wide Shut",
+   "start": 3985.75,
+   "end": 3995.75,
+   "dur": 10,
+   "score": 0.414
+  },
+  {
+   "movie": "The Doom Generation",
+   "start": 2238,
+   "end": 2248,
+   "dur": 10,
+   "score": 0.343
+  },
+  {
+   "movie": "Suspiria",
+   "start": 1911.75,
+   "end": 1921.75,
+   "dur": 10,
+   "score": 0.176
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 2197.25,
+   "end": 2207.25,
+   "dur": 10,
+   "score": 0.719
+  },
+  {
+   "movie": "Climax",
+   "start": 2660.25,
+   "end": 2670.25,
+   "dur": 10,
+   "score": 0.607
+  },
+  {
+   "movie": "Enter the Void",
+   "start": 2749,
+   "end": 2759,
+   "dur": 10,
+   "score": 0.254
+  },
+  {
+   "movie": "Beetlejuice",
+   "start": 1216.25,
+   "end": 1226.25,
+   "dur": 10,
+   "score": 0.561
+  },
+  {
+   "movie": "Blade 1",
+   "start": 2528.5,
+   "end": 2538.5,
+   "dur": 10,
+   "score": 0.17
+  },
+  {
+   "movie": "Eyes Wide Shut",
+   "start": 3374.25,
+   "end": 3384.25,
+   "dur": 10,
+   "score": 0.339
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 4950.75,
+   "end": 4960.75,
+   "dur": 10,
+   "score": 0.463
+  },
+  {
+   "movie": "Beetlejuice",
+   "start": 3208.75,
+   "end": 3218.75,
+   "dur": 10,
+   "score": 0.249
+  },
+  {
+   "movie": "Suspiria",
+   "start": 2111.75,
+   "end": 2121.75,
+   "dur": 10,
+   "score": 0.672
+  },
+  {
+   "movie": "Climax",
+   "start": 3001.5,
+   "end": 3011.5,
+   "dur": 10,
+   "score": 0.611
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 5503.75,
+   "end": 5513.75,
+   "dur": 10,
+   "score": 0.329
+  },
+  {
+   "movie": "Eyes Wide Shut",
+   "start": 359,
+   "end": 369,
+   "dur": 10,
+   "score": 0.307
+  },
+  {
+   "movie": "Fallen Angels",
+   "start": 2775,
+   "end": 2785,
+   "dur": 10,
+   "score": 0.341
+  },
+  {
+   "movie": "Suspiria",
+   "start": 5200,
+   "end": 5213.5,
+   "dur": 13.5,
+   "score": 0.213
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 4087.5,
+   "end": 4097.5,
+   "dur": 10,
+   "score": 0.363
+  },
+  {
+   "movie": "The Doom Generation",
+   "start": 1865.5,
+   "end": 1872.75,
+   "dur": 7.25,
+   "score": 0.245
+  },
+  {
+   "movie": "Beetlejuice",
+   "start": 1355.75,
+   "end": 1360,
+   "dur": 4.25,
+   "score": 0.351
+  },
+  {
+   "movie": "Suspiria",
+   "start": 922,
+   "end": 932,
+   "dur": 10,
+   "score": 0.545
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 1054.75,
+   "end": 1064.75,
+   "dur": 10,
+   "score": 0.564
+  },
+  {
+   "movie": "Climax",
+   "start": 1110,
+   "end": 1120,
+   "dur": 10,
+   "score": 0.433
+  },
+  {
+   "movie": "Beetlejuice",
+   "start": 3128.75,
+   "end": 3138.75,
+   "dur": 10,
+   "score": 0.311
+  },
+  {
+   "movie": "City Of God",
+   "start": 2554,
+   "end": 2564,
+   "dur": 10,
+   "score": 0.681
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 428.25,
+   "end": 437.5,
+   "dur": 9.25,
+   "score": 0.479
+  },
+  {
+   "movie": "Suspiria",
+   "start": 1888.25,
+   "end": 1894.5,
+   "dur": 6.25,
+   "score": 0.19
+  },
+  {
+   "movie": "The Doom Generation",
+   "start": 1847.75,
+   "end": 1861.75,
+   "dur": 14,
+   "score": 0.338
+  },
+  {
+   "movie": "House",
+   "start": 1400.75,
+   "end": 1410.75,
+   "dur": 10,
+   "score": 0.343
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 4317.5,
+   "end": 4330,
+   "dur": 12.5,
+   "score": 0.527
+  },
+  {
+   "movie": "Eyes Wide Shut",
+   "start": 1134,
+   "end": 1144,
+   "dur": 10,
+   "score": 0.176
+  },
+  {
+   "movie": "Suspiria",
+   "start": 5150,
+   "end": 5160,
+   "dur": 10,
+   "score": 0.198
+  },
+  {
+   "movie": "Fallen Angels",
+   "start": 2345.5,
+   "end": 2364.5,
+   "dur": 19,
+   "score": 0.385
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 1733.5,
+   "end": 1743.5,
+   "dur": 10,
+   "score": 0.755
+  },
+  {
+   "movie": "House",
+   "start": 612.5,
+   "end": 620.75,
+   "dur": 8.25,
+   "score": 0.208
+  },
+  {
+   "movie": "Suspiria",
+   "start": 1219.75,
+   "end": 1229.75,
+   "dur": 10,
+   "score": 0.334
+  },
+  {
+   "movie": "Beetlejuice",
+   "start": 470,
+   "end": 473,
+   "dur": 3,
+   "score": 0.435
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 1720.5,
+   "end": 1725.75,
+   "dur": 5.25,
+   "score": 0.42
+  },
+  {
+   "movie": "The Doom Generation",
+   "start": 1070.75,
+   "end": 1080.75,
+   "dur": 10,
+   "score": 0.221
+  },
+  {
+   "movie": "Enter the Void",
+   "start": 7139.25,
+   "end": 7155.75,
+   "dur": 16.5,
+   "score": 0.505
+  },
+  {
+   "movie": "House",
+   "start": 1175.5,
+   "end": 1193.5,
+   "dur": 18,
+   "score": 0.584
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 5951.75,
+   "end": 5961.75,
+   "dur": 10,
+   "score": 0.829
+  },
+  {
+   "movie": "Suspiria",
+   "start": 621,
+   "end": 631,
+   "dur": 10,
+   "score": 0.176
+  },
+  {
+   "movie": "Beetlejuice",
+   "start": 1725.75,
+   "end": 1735.75,
+   "dur": 10,
+   "score": 0.293
+  },
+  {
+   "movie": "Climax",
+   "start": 3081.5,
+   "end": 3091.5,
+   "dur": 10,
+   "score": 0.619
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 1154.75,
+   "end": 1164.75,
+   "dur": 10,
+   "score": 0.697
+  },
+  {
+   "movie": "Suspiria",
+   "start": 5060,
+   "end": 5064,
+   "dur": 4,
+   "score": 0.213
+  },
+  {
+   "movie": "Beetlejuice",
+   "start": 1780.75,
+   "end": 1790.75,
+   "dur": 10,
+   "score": 0.167
+  },
+  {
+   "movie": "Climax",
+   "start": 1040,
+   "end": 1050,
+   "dur": 10,
+   "score": 0.693
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 2510,
+   "end": 2520,
+   "dur": 10,
+   "score": 0.283
+  },
+  {
+   "movie": "Fallen Angels",
+   "start": 803.25,
+   "end": 813.75,
+   "dur": 10.5,
+   "score": 0.204
+  },
+  {
+   "movie": "Beetlejuice",
+   "start": 1110.25,
+   "end": 1114,
+   "dur": 3.75,
+   "score": 0.304
+  },
+  {
+   "movie": "The Doom Generation",
+   "start": 2178.5,
+   "end": 2182.75,
+   "dur": 4.25,
+   "score": 0.354
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 4910.75,
+   "end": 4920.75,
+   "dur": 10,
+   "score": 0.435
+  },
+  {
+   "movie": "Enter the Void",
+   "start": 612.75,
+   "end": 622.75,
+   "dur": 10,
+   "score": 0.427
+  },
+  {
+   "movie": "Climax",
+   "start": 640,
+   "end": 650,
+   "dur": 10,
+   "score": 0.685
+  },
+  {
+   "movie": "Eyes Wide Shut",
+   "start": 5057.75,
+   "end": 5067.75,
+   "dur": 10,
+   "score": 0.186
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 5797.75,
+   "end": 5807.75,
+   "dur": 10,
+   "score": 0.276
+  },
+  {
+   "movie": "Suspiria",
+   "start": 2051.75,
+   "end": 2061.75,
+   "dur": 10,
+   "score": 0.225
+  },
+  {
+   "movie": "Beetlejuice",
+   "start": 3168.75,
+   "end": 3178.75,
+   "dur": 10,
+   "score": 0.323
+  },
+  {
+   "movie": "Climax",
+   "start": 630,
+   "end": 640,
+   "dur": 10,
+   "score": 0.764
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 5463.75,
+   "end": 5473.75,
+   "dur": 10,
+   "score": 0.645
+  },
+  {
+   "movie": "Eyes Wide Shut",
+   "start": 252.75,
+   "end": 269,
+   "dur": 16.25,
+   "score": 0.421
+  },
+  {
+   "movie": "The Doom Generation",
+   "start": 140,
+   "end": 150,
+   "dur": 10,
+   "score": 0.193
+  },
+  {
+   "movie": "Climax",
+   "start": 1090,
+   "end": 1100,
+   "dur": 10,
+   "score": 0.571
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 5723.75,
+   "end": 5733.75,
+   "dur": 10,
+   "score": 0.375
+  },
+  {
+   "movie": "House",
+   "start": 3236.5,
+   "end": 3239.5,
+   "dur": 3,
+   "score": 0.333
+  },
+  {
+   "movie": "Enter the Void",
+   "start": 7155.75,
+   "end": 7167.25,
+   "dur": 11.5,
+   "score": 0.501
+  },
+  {
+   "movie": "Fallen Angels",
+   "start": 950,
+   "end": 954.5,
+   "dur": 4.5,
+   "score": 0.248
+  },
+  {
+   "movie": "Suspiria",
+   "start": 5160,
+   "end": 5170,
+   "dur": 10,
+   "score": 0.173
+  },
+  {
+   "movie": "Climax",
+   "start": 2226.5,
+   "end": 2236.5,
+   "dur": 10,
+   "score": 0.699
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 1654.75,
+   "end": 1664.75,
+   "dur": 10,
+   "score": 0.66
+  },
+  {
+   "movie": "House",
+   "start": 1029.25,
+   "end": 1034.75,
+   "dur": 5.5,
+   "score": 0.251
+  },
+  {
+   "movie": "The Doom Generation",
+   "start": 1204.75,
+   "end": 1220.75,
+   "dur": 16,
+   "score": 0.506
+  },
+  {
+   "movie": "Beetlejuice",
+   "start": 2975.5,
+   "end": 2985.5,
+   "dur": 10,
+   "score": 0.372
+  },
+  {
+   "movie": "Blade 1",
+   "start": 4785,
+   "end": 4788,
+   "dur": 3,
+   "score": 0.247
+  },
+  {
+   "movie": "House",
+   "start": 4347.5,
+   "end": 4351.5,
+   "dur": 4,
+   "score": 0.25
+  },
+  {
+   "movie": "Suspiria",
+   "start": 1082.25,
+   "end": 1086.5,
+   "dur": 4.25,
+   "score": 0.272
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 6465.5,
+   "end": 6472,
+   "dur": 6.5,
+   "score": 0.384
+  },
+  {
+   "movie": "The Doom Generation",
+   "start": 723.25,
+   "end": 726.25,
+   "dur": 3,
+   "score": 0.354
+  },
+  {
+   "movie": "House",
+   "start": 312,
+   "end": 322,
+   "dur": 10,
+   "score": 0.304
+  },
+  {
+   "movie": "Eyes Wide Shut",
+   "start": 309,
+   "end": 319,
+   "dur": 10,
+   "score": 0.318
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 4568,
+   "end": 4578,
+   "dur": 10,
+   "score": 0.44
+  },
+  {
+   "movie": "The Doom Generation",
+   "start": 1861.75,
+   "end": 1865.5,
+   "dur": 3.75,
+   "score": 0.183
+  },
+  {
+   "movie": "House",
+   "start": 1516,
+   "end": 1526,
+   "dur": 10,
+   "score": 0.254
+  },
+  {
+   "movie": "Suspiria",
+   "start": 1908,
+   "end": 1911.75,
+   "dur": 3.75,
+   "score": 0.316
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 5947.5,
+   "end": 5951.75,
+   "dur": 4.25,
+   "score": 0.612
+  },
+  {
+   "movie": "Beetlejuice",
+   "start": 3148.75,
+   "end": 3158.75,
+   "dur": 10,
+   "score": 0.388
+  },
+  {
+   "movie": "Eyes Wide Shut",
+   "start": 3364.25,
+   "end": 3374.25,
+   "dur": 10,
+   "score": 0.43
+  },
+  {
+   "movie": "Blade 1",
+   "start": 340.25,
+   "end": 350.25,
+   "dur": 10,
+   "score": 1,
+   "pinned": true
+  },
+  {
+   "movie": "The Doom Generation",
+   "start": 734,
+   "end": 748.75,
+   "dur": 14.75,
+   "score": 0.443
+  },
+  {
+   "movie": "Beetlejuice",
+   "start": 348.75,
+   "end": 359.5,
+   "dur": 10.75,
+   "score": 0.247
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 4362,
+   "end": 4372,
+   "dur": 10,
+   "score": 0.53
+  },
+  {
+   "movie": "Suspiria",
+   "start": 1868.5,
+   "end": 1875.25,
+   "dur": 6.75,
+   "score": 0.211
+  },
+  {
+   "movie": "City Of God",
+   "start": 4662.75,
+   "end": 4669,
+   "dur": 6.25,
+   "score": 0.169
+  },
+  {
+   "movie": "The Doom Generation",
+   "start": 1278.25,
+   "end": 1283.5,
+   "dur": 5.25,
+   "score": 0.41
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 1594.25,
+   "end": 1607,
+   "dur": 12.75,
+   "score": 0.292
+  },
+  {
+   "movie": "Eyes Wide Shut",
+   "start": 279,
+   "end": 289,
+   "dur": 10,
+   "score": 0.392
+  },
+  {
+   "movie": "Enter the Void",
+   "start": 4178.25,
+   "end": 4188.25,
+   "dur": 10,
+   "score": 0.259
+  },
+  {
+   "movie": "Climax",
+   "start": 2981.5,
+   "end": 2991.5,
+   "dur": 10,
+   "score": 0.611
+  },
+  {
+   "movie": "The Doom Generation",
+   "start": 1300.25,
+   "end": 1306.75,
+   "dur": 6.5,
+   "score": 0.36
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 4065.25,
+   "end": 4074,
+   "dur": 8.75,
+   "score": 0.539
+  },
+  {
+   "movie": "City Of God",
+   "start": 3555.75,
+   "end": 3559.75,
+   "dur": 4,
+   "score": 0.196
+  },
+  {
+   "movie": "Suspiria",
+   "start": 542,
+   "end": 552,
+   "dur": 10,
+   "score": 0.198
+  },
+  {
+   "movie": "Beetlejuice",
+   "start": 5002.75,
+   "end": 5021.75,
+   "dur": 19,
+   "score": 0.582
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 2097.25,
+   "end": 2107.25,
+   "dur": 10,
+   "score": 0.813
+  },
+  {
+   "movie": "House",
+   "start": 600.25,
+   "end": 609,
+   "dur": 8.75,
+   "score": 0.339
+  },
+  {
+   "movie": "The Doom Generation",
+   "start": 1880.25,
+   "end": 1898.75,
+   "dur": 18.5,
+   "score": 0.317
+  },
+  {
+   "movie": "City Of God",
+   "start": 3124.25,
+   "end": 3137,
+   "dur": 12.75,
+   "score": 0.193
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 219.5,
+   "end": 228.5,
+   "dur": 9,
+   "score": 0.566
+  },
+  {
+   "movie": "Enter the Void",
+   "start": 6908,
+   "end": 6918,
+   "dur": 10,
+   "score": 0.245
+  },
+  {
+   "movie": "Climax",
+   "start": 3011.5,
+   "end": 3021.5,
+   "dur": 10,
+   "score": 0.663
+  },
+  {
+   "movie": "Fallen Angels",
+   "start": 2236.75,
+   "end": 2247.75,
+   "dur": 11,
+   "score": 0.249
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 955.25,
+   "end": 969.25,
+   "dur": 14,
+   "score": 0.492
+  },
+  {
+   "movie": "Eyes Wide Shut",
+   "start": 3454.25,
+   "end": 3464.25,
+   "dur": 10,
+   "score": 0.319
+  },
+  {
+   "movie": "Beetlejuice",
+   "start": 4992.75,
+   "end": 5002.75,
+   "dur": 10,
+   "score": 0.5
+  },
+  {
+   "movie": "Blade 1",
+   "start": 330.25,
+   "end": 340.25,
+   "dur": 10,
+   "score": 1,
+   "pinned": true
+  },
+  {
+   "movie": "Fallen Angels",
+   "start": 1631.5,
+   "end": 1641.5,
+   "dur": 10,
+   "score": 0.205
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 2030,
+   "end": 2040,
+   "dur": 10,
+   "score": 0.859
+  },
+  {
+   "movie": "Climax",
+   "start": 2246.5,
+   "end": 2256.5,
+   "dur": 10,
+   "score": 0.716
+  },
+  {
+   "movie": "Beetlejuice",
+   "start": 3178.75,
+   "end": 3188.75,
+   "dur": 10,
+   "score": 0.372
+  },
+  {
+   "movie": "Eyes Wide Shut",
+   "start": 4097,
+   "end": 4107,
+   "dur": 10,
+   "score": 0.367
+  },
+  {
+   "movie": "Suspiria",
+   "start": 2101.75,
+   "end": 2111.75,
+   "dur": 10,
+   "score": 0.255
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 2920,
+   "end": 2930,
+   "dur": 10,
+   "score": 0.316
+  },
+  {
+   "movie": "House",
+   "start": 2067.25,
+   "end": 2077.25,
+   "dur": 10,
+   "score": 0.171
+  },
+  {
+   "movie": "Climax",
+   "start": 3361.5,
+   "end": 3371.5,
+   "dur": 10,
+   "score": 0.305
+  },
+  {
+   "movie": "Suspiria",
+   "start": 1229.75,
+   "end": 1239.75,
+   "dur": 10,
+   "score": 0.477
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 392,
+   "end": 397.25,
+   "dur": 5.25,
+   "score": 0.414
+  },
+  {
+   "movie": "The Doom Generation",
+   "start": 1839,
+   "end": 1847.75,
+   "dur": 8.75,
+   "score": 0.418
+  },
+  {
+   "movie": "House",
+   "start": 554,
+   "end": 572.5,
+   "dur": 18.5,
+   "score": 0.327
+  },
+  {
+   "movie": "Eyes Wide Shut",
+   "start": 605,
+   "end": 615,
+   "dur": 10,
+   "score": 0.343
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 1944.5,
+   "end": 1954.5,
+   "dur": 10,
+   "score": 0.871
+  },
+  {
+   "movie": "Suspiria",
+   "start": 3386,
+   "end": 3400,
+   "dur": 14,
+   "score": 0.304
+  },
+  {
+   "movie": "House",
+   "start": 350.25,
+   "end": 360.25,
+   "dur": 10,
+   "score": 0.307
+  },
+  {
+   "movie": "Eyes Wide Shut",
+   "start": 515,
+   "end": 525,
+   "dur": 10,
+   "score": 0.511
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 5283.75,
+   "end": 5293.75,
+   "dur": 10,
+   "score": 0.881
+  },
+  {
+   "movie": "Blade 1",
+   "start": 370.25,
+   "end": 383,
+   "dur": 12.75,
+   "score": 1,
+   "pinned": true
+  },
+  {
+   "movie": "Beetlejuice",
+   "start": 4222.75,
+   "end": 4232.75,
+   "dur": 10,
+   "score": 0.347
+  },
+  {
+   "movie": "Eyes Wide Shut",
+   "start": 3464.25,
+   "end": 3474.25,
+   "dur": 10,
+   "score": 0.31
+  },
+  {
+   "movie": "The Doom Generation",
+   "start": 1274.5,
+   "end": 1278.25,
+   "dur": 3.75,
+   "score": 0.857
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 4110.25,
+   "end": 4120.25,
+   "dur": 10,
+   "score": 0.307
+  },
+  {
+   "movie": "House",
+   "start": 1363,
+   "end": 1375.75,
+   "dur": 12.75,
+   "score": 0.317
+  },
+  {
+   "movie": "Climax",
+   "start": 2159,
+   "end": 2169,
+   "dur": 10,
+   "score": 0.211
+  },
+  {
+   "movie": "Fallen Angels",
+   "start": 2325.5,
+   "end": 2335.5,
+   "dur": 10,
+   "score": 0.288
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 4049.25,
+   "end": 4059.75,
+   "dur": 10.5,
+   "score": 0.38
+  },
+  {
+   "movie": "The Doom Generation",
+   "start": 730.75,
+   "end": 734,
+   "dur": 3.25,
+   "score": 0.3
+  },
+  {
+   "movie": "Suspiria",
+   "start": 522,
+   "end": 532,
+   "dur": 10,
+   "score": 0.275
+  },
+  {
+   "movie": "Eyes Wide Shut",
+   "start": 1277.75,
+   "end": 1283.25,
+   "dur": 5.5,
+   "score": 0.182
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 5046.25,
+   "end": 5053,
+   "dur": 6.75,
+   "score": 0.452
+  },
+  {
+   "movie": "City Of God",
+   "start": 2829.75,
+   "end": 2838.5,
+   "dur": 8.75,
+   "score": 0.246
+  },
+  {
+   "movie": "The Doom Generation",
+   "start": 602,
+   "end": 608.25,
+   "dur": 6.25,
+   "score": 0.296
+  },
+  {
+   "movie": "Suspiria",
+   "start": 2736,
+   "end": 2746,
+   "dur": 10,
+   "score": 0.357
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 4392,
+   "end": 4402,
+   "dur": 10,
+   "score": 0.672
+  },
+  {
+   "movie": "House",
+   "start": 1014.25,
+   "end": 1029.25,
+   "dur": 15,
+   "score": 0.475
+  },
+  {
+   "movie": "Eyes Wide Shut",
+   "start": 189.25,
+   "end": 199.25,
+   "dur": 10,
+   "score": 0.289
+  },
+  {
+   "movie": "Suspiria",
+   "start": 872,
+   "end": 882,
+   "dur": 10,
+   "score": 0.246
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 2137.25,
+   "end": 2147.25,
+   "dur": 10,
+   "score": 0.773
+  },
+  {
+   "movie": "The Doom Generation",
+   "start": 1341.25,
+   "end": 1345,
+   "dur": 3.75,
+   "score": 0.186
+  },
+  {
+   "movie": "House",
+   "start": 572.5,
+   "end": 576.75,
+   "dur": 4.25,
+   "score": 0.256
+  },
+  {
+   "movie": "Suspiria",
+   "start": 1894.5,
+   "end": 1904.75,
+   "dur": 10.25,
+   "score": 0.184
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 5273.75,
+   "end": 5283.75,
+   "dur": 10,
+   "score": 0.812
+  },
+  {
+   "movie": "Eyes Wide Shut",
+   "start": 898.25,
+   "end": 908.25,
+   "dur": 10,
+   "score": 0.376
+  },
+  {
+   "movie": "The Doom Generation",
+   "start": 2248,
+   "end": 2258,
+   "dur": 10,
+   "score": 0.256
+  },
+  {
+   "movie": "Beetlejuice",
+   "start": 3046,
+   "end": 3058.75,
+   "dur": 12.75,
+   "score": 0.431
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 4900.75,
+   "end": 4910.75,
+   "dur": 10,
+   "score": 0.46
+  },
+  {
+   "movie": "Suspiria",
+   "start": 515.75,
+   "end": 522,
+   "dur": 6.25,
+   "score": 0.189
+  },
+  {
+   "movie": "Fallen Angels",
+   "start": 2335.5,
+   "end": 2345.5,
+   "dur": 10,
+   "score": 0.222
+  },
+  {
+   "movie": "City Of God",
+   "start": 3873.25,
+   "end": 3879,
+   "dur": 5.75,
+   "score": 0.291
+  },
+  {
+   "movie": "Eyes Wide Shut",
+   "start": 439,
+   "end": 455,
+   "dur": 16,
+   "score": 0.295
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 6482,
+   "end": 6493.25,
+   "dur": 11.25,
+   "score": 0.482
+  },
+  {
+   "movie": "Suspiria",
+   "start": 1093.75,
+   "end": 1097,
+   "dur": 3.25,
+   "score": 0.348
+  },
+  {
+   "movie": "City Of God",
+   "start": 6697,
+   "end": 6704.25,
+   "dur": 7.25,
+   "score": 0.24
+  },
+  {
+   "movie": "Beetlejuice",
+   "start": 1196.25,
+   "end": 1206.25,
+   "dur": 10,
+   "score": 0.639
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 3500.5,
+   "end": 3504.75,
+   "dur": 4.25,
+   "score": 0.298
+  },
+  {
+   "movie": "The Doom Generation",
+   "start": 581.25,
+   "end": 594.5,
+   "dur": 13.25,
+   "score": 0.366
+  },
+  {
+   "movie": "Eyes Wide Shut",
+   "start": 908.25,
+   "end": 918.25,
+   "dur": 10,
+   "score": 0.499
+  },
+  {
+   "movie": "Suspiria",
+   "start": 2601.25,
+   "end": 2611.25,
+   "dur": 10,
+   "score": 0.298
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 6300.25,
+   "end": 6308.25,
+   "dur": 8,
+   "score": 0.278
+  },
+  {
+   "movie": "Beetlejuice",
+   "start": 3188.75,
+   "end": 3198.75,
+   "dur": 10,
+   "score": 0.357
+  },
+  {
+   "movie": "The Doom Generation",
+   "start": 828.75,
+   "end": 838.75,
+   "dur": 10,
+   "score": 0.527
+  },
+  {
+   "movie": "Climax",
+   "start": 2841.5,
+   "end": 2851.5,
+   "dur": 10,
+   "score": 0.188
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 2310,
+   "end": 2320,
+   "dur": 10,
+   "score": 0.877
+  },
+  {
+   "movie": "House",
+   "start": 4588.5,
+   "end": 4607,
+   "dur": 18.5,
+   "score": 0.204
+  },
+  {
+   "movie": "Beetlejuice",
+   "start": 4591,
+   "end": 4604,
+   "dur": 13,
+   "score": 0.23
+  },
+  {
+   "movie": "The Doom Generation",
+   "start": 3121.25,
+   "end": 3133.5,
+   "dur": 12.25,
+   "score": 0.233
+  },
+  {
+   "movie": "Suspiria",
+   "start": 2681.25,
+   "end": 2691.25,
+   "dur": 10,
+   "score": 0.611
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 6425.25,
+   "end": 6444.5,
+   "dur": 19.25,
+   "score": 0.627
+  },
+  {
+   "movie": "Eyes Wide Shut",
+   "start": 199.25,
+   "end": 212.75,
+   "dur": 13.5,
+   "score": 0.651
+  },
+  {
+   "movie": "City Of God",
+   "start": 2584,
+   "end": 2594,
+   "dur": 10,
+   "score": 0.532
+  },
+  {
+   "movie": "Beetlejuice",
+   "start": 3748.75,
+   "end": 3758.75,
+   "dur": 10,
+   "score": 0.565
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 2290,
+   "end": 2300,
+   "dur": 10,
+   "score": 0.85
+  },
+  {
+   "movie": "Suspiria",
+   "start": 1421.25,
+   "end": 1433.25,
+   "dur": 12,
+   "score": 0.201
+  },
+  {
+   "movie": "The Doom Generation",
+   "start": 1220.75,
+   "end": 1227,
+   "dur": 6.25,
+   "score": 0.356
+  },
+  {
+   "movie": "Enter the Void",
+   "start": 522.75,
+   "end": 532.75,
+   "dur": 10,
+   "score": 0.194
+  },
+  {
+   "movie": "Beetlejuice",
+   "start": 4794.75,
+   "end": 4810.75,
+   "dur": 16,
+   "score": 0.168
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 4940.75,
+   "end": 4950.75,
+   "dur": 10,
+   "score": 0.553
+  },
+  {
+   "movie": "Suspiria",
+   "start": 2962.5,
+   "end": 2972.5,
+   "dur": 10,
+   "score": 0.224
+  },
+  {
+   "movie": "The Doom Generation",
+   "start": 1349,
+   "end": 1359,
+   "dur": 10,
+   "score": 0.333
+  },
+  {
+   "movie": "Beetlejuice",
+   "start": 4915.75,
+   "end": 4925.75,
+   "dur": 10,
+   "score": 0.631
+  },
+  {
+   "movie": "City Of God",
+   "start": 3889,
+   "end": 3898,
+   "dur": 9,
+   "score": 0.166
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 3566.25,
+   "end": 3578,
+   "dur": 11.75,
+   "score": 0.757
+  },
+  {
+   "movie": "Eyes Wide Shut",
+   "start": 3354.25,
+   "end": 3364.25,
+   "dur": 10,
+   "score": 0.39
+  },
+  {
+   "movie": "Beetlejuice",
+   "start": 5059.25,
+   "end": 5067.5,
+   "dur": 8.25,
+   "score": 0.626
+  },
+  {
+   "movie": "The Doom Generation",
+   "start": 1345,
+   "end": 1349,
+   "dur": 4,
+   "score": 0.617
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 5373.75,
+   "end": 5383.75,
+   "dur": 10,
+   "score": 0.611
+  },
+  {
+   "movie": "Suspiria",
+   "start": 2912.5,
+   "end": 2922.5,
+   "dur": 10,
+   "score": 0.185
+  },
+  {
+   "movie": "Beetlejuice",
+   "start": 1360,
+   "end": 1369,
+   "dur": 9,
+   "score": 0.614
+  },
+  {
+   "movie": "City Of God",
+   "start": 3722.25,
+   "end": 3726.75,
+   "dur": 4.5,
+   "score": 0.166
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 1725.75,
+   "end": 1730,
+   "dur": 4.25,
+   "score": 0.322
+  },
+  {
+   "movie": "Suspiria",
+   "start": 1249.75,
+   "end": 1259.75,
+   "dur": 10,
+   "score": 0.25
+  },
+  {
+   "movie": "Beetlejuice",
+   "start": 4212.75,
+   "end": 4222.75,
+   "dur": 10,
+   "score": 0.415
+  },
+  {
+   "movie": "Eyes Wide Shut",
+   "start": 3538,
+   "end": 3548,
+   "dur": 10,
+   "score": 0.25
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 905.25,
+   "end": 915.25,
+   "dur": 10,
+   "score": 0.617
+  },
+  {
+   "movie": "Suspiria",
+   "start": 962.25,
+   "end": 965.5,
+   "dur": 3.25,
+   "score": 0.284
+  },
+  {
+   "movie": "Beetlejuice",
+   "start": 4925.75,
+   "end": 4935.75,
+   "dur": 10,
+   "score": 0.481
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 1103,
+   "end": 1108.5,
+   "dur": 5.5,
+   "score": 0.536
+  },
+  {
+   "movie": "Eyes Wide Shut",
+   "start": 1114,
+   "end": 1124,
+   "dur": 10,
+   "score": 0.371
+  },
+  {
+   "movie": "Suspiria",
+   "start": 2611.25,
+   "end": 2630.25,
+   "dur": 19,
+   "score": 0.278
+  },
+  {
+   "movie": "Fallen Angels",
+   "start": 2305.5,
+   "end": 2315.5,
+   "dur": 10,
+   "score": 0.269
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 1555.25,
+   "end": 1567.75,
+   "dur": 12.5,
+   "score": 0.306
+  },
+  {
+   "movie": "The Doom Generation",
+   "start": 1190.75,
+   "end": 1195.25,
+   "dur": 4.5,
+   "score": 0.688
+  },
+  {
+   "movie": "Beetlejuice",
+   "start": 1186.25,
+   "end": 1196.25,
+   "dur": 10,
+   "score": 0.529
+  },
+  {
+   "movie": "Suspiria",
+   "start": 474.5,
+   "end": 484.5,
+   "dur": 10,
+   "score": 0.212
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 4890.75,
+   "end": 4900.75,
+   "dur": 10,
+   "score": 0.543
+  },
+  {
+   "movie": "City Of God",
+   "start": 3563.5,
+   "end": 3566.5,
+   "dur": 3,
+   "score": 0.244
+  },
+  {
+   "movie": "Blade 1",
+   "start": 2730.25,
+   "end": 2737.75,
+   "dur": 7.5,
+   "score": 0.372
+  },
+  {
+   "movie": "Suspiria",
+   "start": 1199.75,
+   "end": 1209.75,
+   "dur": 10,
+   "score": 0.549
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 1954.5,
+   "end": 1964.5,
+   "dur": 10,
+   "score": 0.827
+  },
+  {
+   "movie": "Enter the Void",
+   "start": 2769,
+   "end": 2779,
+   "dur": 10,
+   "score": 0.42
+  },
+  {
+   "movie": "The Doom Generation",
+   "start": 2646.5,
+   "end": 2659,
+   "dur": 12.5,
+   "score": 0.225
+  },
+  {
+   "movie": "Eyes Wide Shut",
+   "start": 6315.5,
+   "end": 6325.5,
+   "dur": 10,
+   "score": 0.408
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 5263.75,
+   "end": 5273.75,
+   "dur": 10,
+   "score": 0.82
+  },
+  {
+   "movie": "Suspiria",
+   "start": 532,
+   "end": 542,
+   "dur": 10,
+   "score": 0.228
+  },
+  {
+   "movie": "The Doom Generation",
+   "start": 1227,
+   "end": 1230.5,
+   "dur": 3.5,
+   "score": 0.637
+  },
+  {
+   "movie": "City Of God",
+   "start": 6733,
+   "end": 6744,
+   "dur": 11,
+   "score": 0.268
+  },
+  {
+   "movie": "Beetlejuice",
+   "start": 5067.5,
+   "end": 5080,
+   "dur": 12.5,
+   "score": 0.336
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 988.5,
+   "end": 994.75,
+   "dur": 6.25,
+   "score": 0.242
+  },
+  {
+   "movie": "Suspiria",
+   "start": 2218.75,
+   "end": 2230.75,
+   "dur": 12,
+   "score": 0.331
+  },
+  {
+   "movie": "City Of God",
+   "start": 2574,
+   "end": 2584,
+   "dur": 10,
+   "score": 0.549
+  },
+  {
+   "movie": "Eyes Wide Shut",
+   "start": 918.25,
+   "end": 928.25,
+   "dur": 10,
+   "score": 0.402
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 4077.5,
+   "end": 4087.5,
+   "dur": 10,
+   "score": 0.413
+  },
+  {
+   "movie": "Beetlejuice",
+   "start": 448,
+   "end": 452,
+   "dur": 4,
+   "score": 0.353
+  },
+  {
+   "movie": "The Doom Generation",
+   "start": 692.5,
+   "end": 696.75,
+   "dur": 4.25,
+   "score": 0.234
+  },
+  {
+   "movie": "Eyes Wide Shut",
+   "start": 1164,
+   "end": 1174,
+   "dur": 10,
+   "score": 0.287
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 5253.75,
+   "end": 5263.75,
+   "dur": 10,
+   "score": 0.682
+  },
+  {
+   "movie": "Suspiria",
+   "start": 1687.5,
+   "end": 1696.5,
+   "dur": 9,
+   "score": 0.29
+  },
+  {
+   "movie": "Beetlejuice",
+   "start": 2641.25,
+   "end": 2651.25,
+   "dur": 10,
+   "score": 0.166
+  },
+  {
+   "movie": "Eyes Wide Shut",
+   "start": 1154,
+   "end": 1164,
+   "dur": 10,
+   "score": 0.381
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 5053,
+   "end": 5060.75,
+   "dur": 7.75,
+   "score": 0.768
+  },
+  {
+   "movie": "City Of God",
+   "start": 2861,
+   "end": 2864,
+   "dur": 3,
+   "score": 0.172
+  },
+  {
+   "movie": "House",
+   "start": 530.25,
+   "end": 544,
+   "dur": 13.75,
+   "score": 0.173
+  },
+  {
+   "movie": "Beetlejuice",
+   "start": 452,
+   "end": 465.5,
+   "dur": 13.5,
+   "score": 0.471
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 852,
+   "end": 863.5,
+   "dur": 11.5,
+   "score": 0.577
+  },
+  {
+   "movie": "Suspiria",
+   "start": 1064,
+   "end": 1068.5,
+   "dur": 4.5,
+   "score": 0.371
+  },
+  {
+   "movie": "Eyes Wide Shut",
+   "start": 3517,
+   "end": 3530.25,
+   "dur": 13.25,
+   "score": 0.243
+  },
+  {
+   "movie": "Beetlejuice",
+   "start": 1206.25,
+   "end": 1216.25,
+   "dur": 10,
+   "score": 0.5
+  },
+  {
+   "movie": "Blade 1",
+   "start": 2925.5,
+   "end": 2929.5,
+   "dur": 4,
+   "score": 0.306
+  },
+  {
+   "movie": "Beetlejuice",
+   "start": 1237.5,
+   "end": 1249,
+   "dur": 11.5,
+   "score": 0.323
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 3511.5,
+   "end": 3521.5,
+   "dur": 10,
+   "score": 0.471
+  },
+  {
+   "movie": "Suspiria",
+   "start": 1097,
+   "end": 1107,
+   "dur": 10,
+   "score": 0.45
+  },
+  {
+   "movie": "City Of God",
+   "start": 4409.75,
+   "end": 4417,
+   "dur": 7.25,
+   "score": 0.346
+  },
+  {
+   "movie": "Beetlejuice",
+   "start": 4575.25,
+   "end": 4581,
+   "dur": 5.75,
+   "score": 0.284
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 3267.25,
+   "end": 3278,
+   "dur": 10.75,
+   "score": 0.531
+  },
+  {
+   "movie": "Suspiria",
+   "start": 1189.75,
+   "end": 1199.75,
+   "dur": 10,
+   "score": 0.466
+  },
+  {
+   "movie": "Eyes Wide Shut",
+   "start": 585,
+   "end": 595,
+   "dur": 10,
+   "score": 0.298
+  },
+  {
+   "movie": "Beetlejuice",
+   "start": 1352,
+   "end": 1355.75,
+   "dur": 3.75,
+   "score": 0.228
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 154.25,
+   "end": 160,
+   "dur": 5.75,
+   "score": 0.539
+  },
+  {
+   "movie": "The Doom Generation",
+   "start": 678,
+   "end": 684.75,
+   "dur": 6.75,
+   "score": 0.218
+  },
+  {
+   "movie": "Eyes Wide Shut",
+   "start": 545,
+   "end": 555,
+   "dur": 10,
+   "score": 0.448
+  },
+  {
+   "movie": "Beetlejuice",
+   "start": 4764.75,
+   "end": 4774.75,
+   "dur": 10,
+   "score": 0.427
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 3278,
+   "end": 3295.75,
+   "dur": 17.75,
+   "score": 0.591
+  },
+  {
+   "movie": "Suspiria",
+   "start": 1107,
+   "end": 1125.75,
+   "dur": 18.75,
+   "score": 0.334
+  },
+  {
+   "movie": "Eyes Wide Shut",
+   "start": 765,
+   "end": 780.75,
+   "dur": 15.75,
+   "score": 0.337
+  },
+  {
+   "movie": "City Of God",
+   "start": 4620.25,
+   "end": 4639.5,
+   "dur": 19.25,
+   "score": 0.197
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 1664.75,
+   "end": 1674.75,
+   "dur": 10,
+   "score": 0.827
+  },
+  {
+   "movie": "Beetlejuice",
+   "start": 4810.75,
+   "end": 4814.25,
+   "dur": 3.5,
+   "score": 0.604
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 3640.25,
+   "end": 3644.5,
+   "dur": 4.25,
+   "score": 0.258
+  },
+  {
+   "movie": "Eyes Wide Shut",
+   "start": 928.25,
+   "end": 938.25,
+   "dur": 10,
+   "score": 0.313
+  },
+  {
+   "movie": "City Of God",
+   "start": 2564,
+   "end": 2574,
+   "dur": 10,
+   "score": 0.653
+  },
+  {
+   "movie": "Beetlejuice",
+   "start": 4697.5,
+   "end": 4712.5,
+   "dur": 15,
+   "score": 0.224
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 3833.5,
+   "end": 3838,
+   "dur": 4.5,
+   "score": 0.345
+  },
+  {
+   "movie": "Eyes Wide Shut",
+   "start": 525,
+   "end": 535,
+   "dur": 10,
+   "score": 0.393
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 3398.5,
+   "end": 3408.5,
+   "dur": 10,
+   "score": 0.403
+  },
+  {
+   "movie": "Beetlejuice",
+   "start": 4540.25,
+   "end": 4543.75,
+   "dur": 3.5,
+   "score": 0.567
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 3257.25,
+   "end": 3267.25,
+   "dur": 10,
+   "score": 0.592
+  },
+  {
+   "movie": "Eyes Wide Shut",
+   "start": 242.75,
+   "end": 252.75,
+   "dur": 10,
+   "score": 0.447
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 5413.75,
+   "end": 5423.75,
+   "dur": 10,
+   "score": 0.593
+  },
+  {
+   "movie": "City Of God",
+   "start": 3718,
+   "end": 3722.25,
+   "dur": 4.25,
+   "score": 0.226
+  },
+  {
+   "movie": "Beetlejuice",
+   "start": 2008.25,
+   "end": 2018.25,
+   "dur": 10,
+   "score": 0.174
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 1087.5,
+   "end": 1103,
+   "dur": 15.5,
+   "score": 0.792
+  },
+  {
+   "movie": "Suspiria",
+   "start": 1770.25,
+   "end": 1788,
+   "dur": 17.75,
+   "score": 0.575
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 1974.5,
+   "end": 1984.5,
+   "dur": 10,
+   "score": 0.891
+  },
+  {
+   "movie": "Beetlejuice",
+   "start": 4754.75,
+   "end": 4764.75,
+   "dur": 10,
+   "score": 0.648
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 3729.5,
+   "end": 3738,
+   "dur": 8.5,
+   "score": 0.343
+  },
+  {
+   "movie": "City Of God",
+   "start": 2940.75,
+   "end": 2950.5,
+   "dur": 9.75,
+   "score": 0.183
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 3758,
+   "end": 3762.75,
+   "dur": 4.75,
+   "score": 0.254
+  },
+  {
+   "movie": "Enter the Void",
+   "start": 2759,
+   "end": 2769,
+   "dur": 10,
+   "score": 0.491
+  },
+  {
+   "movie": "Beetlejuice",
+   "start": 5021.75,
+   "end": 5031.75,
+   "dur": 10,
+   "score": 0.396
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 1014.75,
+   "end": 1024.75,
+   "dur": 10,
+   "score": 0.594
+  },
+  {
+   "movie": "City Of God",
+   "start": 4317,
+   "end": 4321.25,
+   "dur": 4.25,
+   "score": 0.259
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 3247.25,
+   "end": 3257.25,
+   "dur": 10,
+   "score": 0.733
+  },
+  {
+   "movie": "Beetlejuice",
+   "start": 4896.5,
+   "end": 4905.75,
+   "dur": 9.25,
+   "score": 0.334
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 1108.5,
+   "end": 1112.75,
+   "dur": 4.25,
+   "score": 0.754
+  },
+  {
+   "movie": "City Of God",
+   "start": 4519,
+   "end": 4524.75,
+   "dur": 5.75,
+   "score": 0.311
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 4483.75,
+   "end": 4493.75,
+   "dur": 10,
+   "score": 0.429
+  },
+  {
+   "movie": "House",
+   "start": 3801.75,
+   "end": 3811.75,
+   "dur": 10,
+   "score": 0.273
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 5553.75,
+   "end": 5563.75,
+   "dur": 10,
+   "score": 0.566
+  },
+  {
+   "movie": "City Of God",
+   "start": 4610.25,
+   "end": 4618,
+   "dur": 7.75,
+   "score": 0.397
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 560.5,
+   "end": 574.25,
+   "dur": 13.75,
+   "score": 0.743
+  },
+  {
+   "movie": "Beetlejuice",
+   "start": 386.5,
+   "end": 403.75,
+   "dur": 17.25,
+   "score": 0.343
+  },
+  {
+   "movie": "Enter the Void",
+   "start": 6698.75,
+   "end": 6708.75,
+   "dur": 10,
+   "score": 0.188
+  },
+  {
+   "movie": "City Of God",
+   "start": 4669,
+   "end": 4673,
+   "dur": 4,
+   "score": 0.238
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 5473.75,
+   "end": 5483.75,
+   "dur": 10,
+   "score": 0.722
+  },
+  {
+   "movie": "Beetlejuice",
+   "start": 321.75,
+   "end": 325.25,
+   "dur": 3.5,
+   "score": 0.278
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 1924.5,
+   "end": 1934.5,
+   "dur": 10,
+   "score": 0.769
+  },
+  {
+   "movie": "City Of God",
+   "start": 4334.25,
+   "end": 4344.25,
+   "dur": 10,
+   "score": 0.384
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 473,
+   "end": 483,
+   "dur": 10,
+   "score": 0.654
+  },
+  {
+   "movie": "The Doom Generation",
+   "start": 621.25,
+   "end": 624.5,
+   "dur": 3.25,
+   "score": 0.305
+  },
+  {
+   "movie": "House",
+   "start": 997.75,
+   "end": 1014.25,
+   "dur": 16.5,
+   "score": 0.501
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 899.75,
+   "end": 905.25,
+   "dur": 5.5,
+   "score": 0.784
+  },
+  {
+   "movie": "City Of God",
+   "start": 4464,
+   "end": 4484,
+   "dur": 20,
+   "score": 0.226
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 5513.75,
+   "end": 5523.75,
+   "dur": 10,
+   "score": 0.375
+  },
+  {
+   "movie": "Beetlejuice",
+   "start": 1449.25,
+   "end": 1456.5,
+   "dur": 7.25,
+   "score": 0.424
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 5171.5,
+   "end": 5183.75,
+   "dur": 12.25,
+   "score": 0.57
+  },
+  {
+   "movie": "City Of God",
+   "start": 3996.75,
+   "end": 4000.25,
+   "dur": 3.5,
+   "score": 0.173
+  },
+  {
+   "movie": "Blade 1",
+   "start": 6323,
+   "end": 6328,
+   "dur": 5,
+   "score": 0.415
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 534.5,
+   "end": 537.5,
+   "dur": 3,
+   "score": 0.551
+  },
+  {
+   "movie": "Beetlejuice",
+   "start": 2634.5,
+   "end": 2641.25,
+   "dur": 6.75,
+   "score": 0.43
+  },
+  {
+   "movie": "City Of God",
+   "start": 315,
+   "end": 322,
+   "dur": 7,
+   "score": 0.34
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 1572.5,
+   "end": 1576,
+   "dur": 3.5,
+   "score": 0.545
+  },
+  {
+   "movie": "Enter the Void",
+   "start": 5899.25,
+   "end": 5918,
+   "dur": 18.75,
+   "score": 0.174
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 4140.75,
+   "end": 4144.5,
+   "dur": 3.75,
+   "score": 0.545
+  },
+  {
+   "movie": "Beetlejuice",
+   "start": 1393.75,
+   "end": 1399.25,
+   "dur": 5.5,
+   "score": 0.366
+  },
+  {
+   "movie": "House",
+   "start": 4235.25,
+   "end": 4238.75,
+   "dur": 3.5,
+   "score": 0.25
+  },
+  {
+   "movie": "Blade 1",
+   "start": 6337.25,
+   "end": 6340.5,
+   "dur": 3.25,
+   "score": 0.28
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 453,
+   "end": 463,
+   "dur": 10,
+   "score": 0.461
+  },
+  {
+   "movie": "City Of God",
+   "start": 4513.75,
+   "end": 4519,
+   "dur": 5.25,
+   "score": 0.471
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 1684.75,
+   "end": 1694.75,
+   "dur": 10,
+   "score": 0.521
+  },
+  {
+   "movie": "Beetlejuice",
+   "start": 4974.75,
+   "end": 4982.75,
+   "dur": 8,
+   "score": 0.445
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 4023.25,
+   "end": 4026.25,
+   "dur": 3,
+   "score": 0.301
+  },
+  {
+   "movie": "City Of God",
+   "start": 393.25,
+   "end": 400.5,
+   "dur": 7.25,
+   "score": 0.204
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 3782.75,
+   "end": 3792.75,
+   "dur": 10,
+   "score": 0.244
+  },
+  {
+   "movie": "Enter the Void",
+   "start": 7129.25,
+   "end": 7139.25,
+   "dur": 10,
+   "score": 0.439
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 5968.75,
+   "end": 5972.25,
+   "dur": 3.5,
+   "score": 0.256
+  },
+  {
+   "movie": "Beetlejuice",
+   "start": 3861.5,
+   "end": 3865.5,
+   "dur": 4,
+   "score": 0.229
+  },
+  {
+   "movie": "City Of God",
+   "start": 375.25,
+   "end": 383.25,
+   "dur": 8,
+   "score": 0.225
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 4588,
+   "end": 4598,
+   "dur": 10,
+   "score": 0.298
+  },
+  {
+   "movie": "Blade 1",
+   "start": 4772.5,
+   "end": 4779.5,
+   "dur": 7,
+   "score": 0.518
+  },
+  {
+   "movie": "Beetlejuice",
+   "start": 4905.75,
+   "end": 4915.75,
+   "dur": 10,
+   "score": 0.554
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 892,
+   "end": 899.75,
+   "dur": 7.75,
+   "score": 0.621
+  },
+  {
+   "movie": "City Of God",
+   "start": 4571.5,
+   "end": 4582.25,
+   "dur": 10.75,
+   "score": 0.342
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 1717.5,
+   "end": 1720.5,
+   "dur": 3,
+   "score": 0.321
+  },
+  {
+   "movie": "Beetlejuice",
+   "start": 403.75,
+   "end": 418.5,
+   "dur": 14.75,
+   "score": 0.223
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 239.75,
+   "end": 244,
+   "dur": 4.25,
+   "score": 0.384
+  },
+  {
+   "movie": "City Of God",
+   "start": 3756.5,
+   "end": 3768,
+   "dur": 11.5,
+   "score": 0.416
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 1454.5,
+   "end": 1463.25,
+   "dur": 8.75,
+   "score": 0.576
+  },
+  {
+   "movie": "Beetlejuice",
+   "start": 3880.75,
+   "end": 3900,
+   "dur": 19.25,
+   "score": 0.245
+  },
+  {
+   "movie": "Blade 1",
+   "start": 6235.25,
+   "end": 6239.25,
+   "dur": 4,
+   "score": 0.604
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 4476.25,
+   "end": 4483.75,
+   "dur": 7.5,
+   "score": 0.544
+  },
+  {
+   "movie": "City Of God",
+   "start": 3499.25,
+   "end": 3503.25,
+   "dur": 4,
+   "score": 0.283
+  },
+  {
+   "movie": "Beetlejuice",
+   "start": 3865.5,
+   "end": 3869.5,
+   "dur": 4,
+   "score": 0.171
+  },
+  {
+   "movie": "Blade 1",
+   "start": 6239.25,
+   "end": 6244,
+   "dur": 4.75,
+   "score": 0.194
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 3721.25,
+   "end": 3729.5,
+   "dur": 8.25,
+   "score": 0.228
+  },
+  {
+   "movie": "City Of God",
+   "start": 4327.5,
+   "end": 4334.25,
+   "dur": 6.75,
+   "score": 0.528
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 4074,
+   "end": 4077.5,
+   "dur": 3.5,
+   "score": 0.337
+  },
+  {
+   "movie": "Blade 1",
+   "start": 464.25,
+   "end": 469.75,
+   "dur": 5.5,
+   "score": 0.209
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 4451.5,
+   "end": 4461.75,
+   "dur": 10.25,
+   "score": 0.452
+  },
+  {
+   "movie": "City Of God",
+   "start": 4487,
+   "end": 4492.75,
+   "dur": 5.75,
+   "score": 0.287
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 6462.25,
+   "end": 6465.5,
+   "dur": 3.25,
+   "score": 0.498
+  },
+  {
+   "movie": "City Of God",
+   "start": 3607.25,
+   "end": 3617.25,
+   "dur": 10,
+   "score": 0.198
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 699.5,
+   "end": 706.5,
+   "dur": 7,
+   "score": 0.537
+  },
+  {
+   "movie": "Beetlejuice",
+   "start": 1444.25,
+   "end": 1449.25,
+   "dur": 5,
+   "score": 0.25
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 5060.75,
+   "end": 5072.25,
+   "dur": 11.5,
+   "score": 0.429
+  },
+  {
+   "movie": "City Of God",
+   "start": 4321.25,
+   "end": 4327.5,
+   "dur": 6.25,
+   "score": 0.422
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 4578,
+   "end": 4588,
+   "dur": 10,
+   "score": 0.353
+  },
+  {
+   "movie": "City Of God",
+   "start": 3696,
+   "end": 3701.25,
+   "dur": 5.25,
+   "score": 0.213
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 3685,
+   "end": 3690.75,
+   "dur": 5.75,
+   "score": 0.333
+  },
+  {
+   "movie": "City Of God",
+   "start": 2864,
+   "end": 2867.25,
+   "dur": 3.25,
+   "score": 0.202
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 3627.25,
+   "end": 3631.5,
+   "dur": 4.25,
+   "score": 0.413
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 6472,
+   "end": 6482,
+   "dur": 10,
+   "score": 0.342
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 4548,
+   "end": 4558,
+   "dur": 10,
+   "score": 0.296
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 4412.25,
+   "end": 4428.25,
+   "dur": 16,
+   "score": 0.52
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 437.5,
+   "end": 453,
+   "dur": 15.5,
+   "score": 0.482
+  },
+  {
+   "movie": "City Of God",
+   "start": 2927.75,
+   "end": 2934,
+   "dur": 6.25,
+   "score": 0.39
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 1730,
+   "end": 1733.5,
+   "dur": 3.5,
+   "score": 0.783
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 6493.25,
+   "end": 6508.5,
+   "dur": 15.25,
+   "score": 0.67
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 166,
+   "end": 184,
+   "dur": 18,
+   "score": 0.409
+  },
+  {
+   "movie": "Blade 1",
+   "start": 383,
+   "end": 397.75,
+   "dur": 14.75,
+   "score": 1,
+   "pinned": true
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 4193.25,
+   "end": 4206,
+   "dur": 12.75,
+   "score": 0.506
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 233.25,
+   "end": 239.75,
+   "dur": 6.5,
+   "score": 0.478
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 228.5,
+   "end": 233.25,
+   "dur": 4.75,
+   "score": 0.463
+  },
+  {
+   "movie": "City Of God",
+   "start": 2541.75,
+   "end": 2554,
+   "dur": 12.25,
+   "score": 0.345
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 3978.5,
+   "end": 3991,
+   "dur": 12.5,
+   "score": 0.318
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 3991,
+   "end": 3996.5,
+   "dur": 5.5,
+   "score": 0.288
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 4029.75,
+   "end": 4033.5,
+   "dur": 3.75,
+   "score": 0.331
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 4019.75,
+   "end": 4023.25,
+   "dur": 3.5,
+   "score": 0.462
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 3708.75,
+   "end": 3721.25,
+   "dur": 12.5,
+   "score": 0.272
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 4039.25,
+   "end": 4049.25,
+   "dur": 10,
+   "score": 0.328
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 4015.75,
+   "end": 4019.75,
+   "dur": 4,
+   "score": 0.29
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 1463.25,
+   "end": 1472.5,
+   "dur": 9.25,
+   "score": 0.605
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 1472.5,
+   "end": 1486.25,
+   "dur": 13.75,
+   "score": 0.408
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 6455.25,
+   "end": 6462.25,
+   "dur": 7,
+   "score": 0.556
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 653,
+   "end": 663,
+   "dur": 10,
+   "score": 0.48
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 733.25,
+   "end": 736.25,
+   "dur": 3,
+   "score": 0.531
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 772,
+   "end": 790.75,
+   "dur": 18.75,
+   "score": 0.521
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 541.5,
+   "end": 546.25,
+   "dur": 4.75,
+   "score": 0.524
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 818.75,
+   "end": 825.5,
+   "dur": 6.75,
+   "score": 0.519
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 808.75,
+   "end": 813.5,
+   "dur": 4.75,
+   "score": 0.571
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 4503.75,
+   "end": 4513.75,
+   "dur": 10,
+   "score": 0.609
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 4428.25,
+   "end": 4431.5,
+   "dur": 3.25,
+   "score": 0.73
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 3617.5,
+   "end": 3621,
+   "dur": 3.5,
+   "score": 0.172
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 6444.5,
+   "end": 6455.25,
+   "dur": 10.75,
+   "score": 0.462
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 537.5,
+   "end": 541.5,
+   "dur": 4,
+   "score": 0.57
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 3705,
+   "end": 3708.75,
+   "dur": 3.75,
+   "score": 0.33
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 832,
+   "end": 842,
+   "dur": 10,
+   "score": 0.479
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 3738,
+   "end": 3745.5,
+   "dur": 7.5,
+   "score": 0.291
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 3750.25,
+   "end": 3755,
+   "dur": 4.75,
+   "score": 0.37
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 813.5,
+   "end": 818.75,
+   "dur": 5.25,
+   "score": 0.607
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 211.5,
+   "end": 219.5,
+   "dur": 8,
+   "score": 0.437
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 6523.75,
+   "end": 6533.75,
+   "dur": 10,
+   "score": 0.501
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 1496.25,
+   "end": 1513.75,
+   "dur": 17.5,
+   "score": 0.462
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 3885.25,
+   "end": 3895.25,
+   "dur": 10,
+   "score": 0.244
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 270.25,
+   "end": 282.75,
+   "dur": 12.5,
+   "score": 0.648
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 1581.25,
+   "end": 1585,
+   "dur": 3.75,
+   "score": 0.33
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 1585,
+   "end": 1590.25,
+   "dur": 5.25,
+   "score": 0.402
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 5961.75,
+   "end": 5968.75,
+   "dur": 7,
+   "score": 0.78
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 190.5,
+   "end": 208.5,
+   "dur": 18,
+   "score": 0.69
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 483,
+   "end": 501.5,
+   "dur": 18.5,
+   "score": 0.823
+  },
+  {
+   "movie": "Blade 1",
+   "start": 6320,
+   "end": 6323,
+   "dur": 3,
+   "score": 0.228
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 1212,
+   "end": 1216.5,
+   "dur": 4.5,
+   "score": 0.701
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 6106.25,
+   "end": 6116.25,
+   "dur": 10,
+   "score": 0.369
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 1590.25,
+   "end": 1594.25,
+   "dur": 4,
+   "score": 0.461
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 5972.25,
+   "end": 5975.25,
+   "dur": 3,
+   "score": 0.599
+  },
+  {
+   "movie": "Fear And Loathing In Las Vegas",
+   "start": 1112.75,
+   "end": 1124.75,
+   "dur": 12,
+   "score": 0.697
+  }
+ ]
+}
