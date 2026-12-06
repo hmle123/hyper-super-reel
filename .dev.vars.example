@@ -4,6 +4,9 @@
 # Folder of source films the reel is cut from (default if omitted: ~/Desktop/Halloween Editing)
 FOOTAGE_DIR=
 
+# Songs for beat-synced edits (default if omitted: ~/Desktop/Edit Music)
+MUSIC_DIR=
+
 # Jev (TypeSafe System One) - scores every candidate moment and picks the clips. REQUIRED.
 # Create a key at https://console.typesafe.ai/keys
 TYPESAFE_API_KEY=

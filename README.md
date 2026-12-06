@@ -6,6 +6,7 @@ It is a fork of [HyperEdit](https://github.com/kevinbadi/hyperedit), an open-sou
 - **A footage pipeline** (`scripts/footage.js`): it normalizes every film to mp4, finds 1–20 s candidate moments from shot cuts, motion and colour, has **Jev** score each one against a written brief, picks the best clips up to a target length, orders them for visual flow and renders the result.
 - **An MCP server** (`scripts/mcp-server.js`): Claude runs the whole pipeline as tools: `footage_plan` → `footage_status` → `footage_build`.
 - **A download airlock** (`tools/airlock/`): anything downloaded lands in a quarantine folder. There it is checked by its content (not its extension), scanned, probed and converted to mp4, and only then moved into your library.
+- **Beat-synced edits** (`scripts/beatsync.js`): give it a playlist and any footage and it makes a real music edit. Similar songs are blended into one another, cuts follow the beat, and movie moments with their own sound bridge into the next song's drop. See *Beat-synced edits* below.
 - **Recipes** (`recipes/`): the brief, settings and full clip list for both versions of the 2026 reel.
 
 > **Easiest way to set up:** install [Claude Code](https://claude.com/claude-code), clone this repo, open a terminal in it, run `claude`, and say **"set me up for the Halloween reel"**.
@@ -48,6 +49,7 @@ macOS on Apple Silicon or Intel. Rendering uses VideoToolbox and falls back to l
 | Python 3.9+ | `brew install python` |
 | GitHub CLI | `brew install gh` then `gh auth login` |
 | ClamAV (optional, used by the airlock if present) | `brew install clamav` (then set up `freshclam`) |
+| librosa (for beat-synced edits) | `bash tools/music/setup.sh` (makes a private Python environment in `tools/music/.venv`) |
 
 ```bash
 gh repo clone <owner>/halloween-reel && cd halloween-reel
@@ -85,6 +87,8 @@ The server reads keys from `.dev.vars` by itself.
 ## Firefox setup (download browser)
 
 Use a hardened Firefox profile as the only browser that downloads source files, and point its downloads at the airlock. Nothing it downloads reaches your library until the airlock has checked it.
+
+**Holden's reference:** the browser and ad-blocker setup follows the [r/Piracy megathread](https://www.reddit.com/r/Piracy/wiki/megathread/). Read its browser and ad-blocking sections alongside the steps below. If the two disagree, keep whichever is stricter. And whatever you download, it still goes through the airlock.
 
 1. **Install Firefox** from https://www.mozilla.org/firefox/ (or `brew install --cask firefox`).
 2. **Make a separate profile.** Open `about:profiles`, choose *Create a New Profile*, name it `airlock`, and launch it. Keep your normal logins and accounts out of this profile.
@@ -147,6 +151,41 @@ With the MCP connected, ask Claude in plain English, for example *"make a 90-min
    To also load the cut into the editor UI, run `npm run ffmpeg-server` and `npm run dev` first. To render only, pass `loadIntoUI: false`.
 
 `jev_search_media` finds specific moments in an analyzed library ("everyone dancing", "a funny argument"), which is useful for choosing `pins`.
+
+## Beat-synced edits
+
+This mode works like an edit maker: drop songs in a folder, point it at any footage library, and it cuts a music video.
+
+```
+songs (MUSIC_DIR, a folder, a file list or an .m3u playlist)
+  └─ analyze ─────── BPM, beat grid, bars, per-beat energy, drops, key (Camelot), timbre   [librosa]
+  └─ group ───────── 3–5 songs that blend (tempo within 8%, compatible keys, similar energy)
+                      each group runs at one tempo; songs are tempo-matched (pitch kept) and
+                      crossfaded over 16 beats on 4-bar phrase boundaries
+footage (FOOTAGE_DIR, analyzed and Jev-scored against the brief as for the reel)
+  └─ hit frames ──── the exact frame of each impact: motion or flash spike + loudness jump
+  └─ Jev ─────────── "is there a visual impact here?" and "is this a standout movie moment?"
+edit
+  └─ cuts follow the music: every bar when it's quiet, every beat when it's loud,
+     half-beats for 2 bars after a drop; never shorter than 0.33 s
+  └─ each cut gets the clip that best fits: brief score + footage energy matched to the music's
+     energy; on accents (drops, big downbeats) impacts are lined up so the hit lands on the beat
+  └─ between groups: the music fades over 2 bars while a movie moment plays with its own sound
+     (shootout, explosion, a great line, a needle drop); its hit frame lands exactly on the
+     next group's drop, and the next group starts mid-song on that drop
+  └─ render: frame-exact cuts, music mixed and normalised to -14 LUFS, film audio muted except moments
+```
+
+Ask Claude in plain English, for example *"make an edit from my Edit Music folder, about a minute per song, vertical, heavy on fights and neon"*. Under the hood:
+
+1. `music_list`: analyzes the songs and shows BPM, key, drops and the proposed groups.
+2. `beat_plan` with `{ dir | files | playlist, order, maxSongSeconds, brief, rhythm, aspect, moments, openWithMoment }` → poll `footage_status`.
+   - `order: "keep"` keeps your playlist order and only starts a new group where songs can't be blended. `"auto"` (the default) regroups by similarity.
+   - `moments: [{ movie: "Heat", hit: 5123.4, lead: 7 }]` hand-picks the bridge moments. `hit` is the second in the film of the gunshot, explosion or last word of the line. Find them with `jev_search_media`.
+   - `aspect`: `16:9` (default), `9:16`, `1:1` or `4:5`.
+3. `beat_build` with `{ planId }`: writes `~/Movies/hyperedit/beat-<id>.mp4`.
+
+Song analysis is cached in `~/.clipwise/music/`, and hit frames and Jev judgments in `~/.clipwise/footage/`, so re-planning with a different brief or song order is quick.
 
 ---
 

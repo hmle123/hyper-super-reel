@@ -296,7 +296,7 @@ export function frameTimes(c) {
   return t;
 }
 
-export async function scoreCandidates(cands, brief = DEFAULT_BRIEF, { batch, vision = true, onProgress, extended = false } = {}) {
+export async function scoreCandidates(cands, brief = DEFAULT_BRIEF, { batch, vision = true, onProgress, extended = false, generic = false } = {}) {
   if (!jevConfigured()) {
     for (const c of cands) { c.score = +(1 / (1 + Math.exp(-(c.energy ?? 0)))).toFixed(3); c.via = 'heuristic'; }
     return { via: 'heuristic', note: 'TYPESAFE_API_KEY not set: ranked on loudness/motion only, with no judgment of content' };
@@ -304,7 +304,7 @@ export async function scoreCandidates(cands, brief = DEFAULT_BRIEF, { batch, vis
   // Jev sees the first frame, the last frame and one frame every 5s per clip (images are documented; video is not) plus the audio/motion numbers.
   const size = batch || (vision ? 5 : 20);
   // Scores are cached on disk per brief so an interrupted run resumes instead of starting over.
-  const cacheFile = scoreCachePath(brief, extended);
+  const cacheFile = scoreCachePath(brief + (generic ? '|generic' : ''), extended);
   const cache = existsSync(cacheFile) ? JSON.parse(readFileSync(cacheFile, 'utf8')) : {};
   const key = c => `${c.file}|${c.start}|${c.end}`;
   const todo = [];
@@ -344,8 +344,11 @@ export async function scoreCandidates(cands, brief = DEFAULT_BRIEF, { batch, vis
     };
     const q = {};
     group.forEach((_, i) => {
-      q[`f${i}`] = noul({ question: `Does \`clips[${i}]\` show something the \`brief\` wants: a party, dancing, a rave or club, drug use, a casino or carnival, costumes, or a clearly funny moment? Judge by its frames.` },
-        { true: 'Clearly a party / dance / drug / casino / carnival / funny moment', false: 'Ordinary, dull, conversational, or unrelated' });
+      q[`f${i}`] = generic
+        ? noul({ question: `Does \`clips[${i}]\` show what the \`brief\` asks for? Judge by its frames.` },
+          { true: 'Clearly matches what the brief wants', false: 'Ordinary, dull, or not what the brief wants' })
+        : noul({ question: `Does \`clips[${i}]\` show something the \`brief\` wants: a party, dancing, a rave or club, drug use, a casino or carnival, costumes, or a clearly funny moment? Judge by its frames.` },
+          { true: 'Clearly a party / dance / drug / casino / carnival / funny moment', false: 'Ordinary, dull, conversational, or unrelated' });
       q[`v${i}`] = noul({ question: `Is \`clips[${i}]\` colourful and visually striking on a big projected wall (saturated colour, neon, strong lighting, bold imagery)?` },
         { true: 'Vivid, saturated, bold, striking', false: 'Muted, murky, dark, flat or plain' });
       q[`b${i}`] = noul({ question: `Is \`clips[${i}]\` something to avoid per the \`brief\`: slow dialogue, dark or murky, title card, credits, studio logo?` },
@@ -571,7 +574,7 @@ function analyzeCached(path) {
 }
 
 /** Prefilter by energy, optionally describe frames, score with Jev. */
-export async function rankLibrary(brief = DEFAULT_BRIEF, { keepFrac = 0.4, minKeep = 30, describe = false, vision = true, onStatus } = {}) {
+export async function rankLibrary(brief = DEFAULT_BRIEF, { keepFrac = 0.4, minKeep = 30, describe = false, vision = true, generic = false, onStatus } = {}) {
   const everything = loadCandidates();
   if (!everything.length) throw new Error('Library has no candidates. Run footage_analyze first.');
   // Prefilter within each film so every movie gets a fair look (a dark film must not be
@@ -586,10 +589,10 @@ export async function rankLibrary(brief = DEFAULT_BRIEF, { keepFrac = 0.4, minKe
   let described = { described: 0, skipped: 'disabled' };
   if (describe) { onStatus?.(`describing ${keep.length} candidates`); described = await describeCandidates(keep); }
   onStatus?.(`scoring ${keep.length} candidates`);
-  const scored = await scoreCandidates(keep, brief, { vision, onProgress: (d, n) => onStatus?.(`scoring ${d}/${n}`) });
+  const scored = await scoreCandidates(keep, brief, { vision, generic, onProgress: (d, n) => onStatus?.(`scoring ${d}/${n}`) });
   // Also reuse any clip already scored in an earlier run (free), even if this run's shortlist skipped it.
   const inKeep = new Set(keep.map(c => `${c.file}|${c.start}|${c.end}`));
-  const cf = scoreCachePath(brief);
+  const cf = scoreCachePath(brief + (generic ? '|generic' : ''));
   if (existsSync(cf)) {
     const cache = JSON.parse(readFileSync(cf, 'utf8'));
     for (const c of everything) {
@@ -625,3 +628,6 @@ export async function rankLibraryV3({ prevPlanId, focus = [], brief = BRIEF_V3, 
   const scoring = await scoreCandidates(list, brief, { vision, extended: true, onProgress: (d, n) => onStatus?.(`scoring ${d}/${n}`) });
   return { all: everything.length, scored: list, scoring, legacyFilms: [...legacy] };
 }
+
+// Shared helpers for the beat-synced edit mode (scripts/beatsync.js).
+export { run, pool, frameJpeg, parseMetadataStream };

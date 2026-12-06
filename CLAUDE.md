@@ -10,6 +10,8 @@ If the user wants to set up the kit, make a reel, get a Jev key, or set up Firef
 
 - `scripts/footage.js`: normalize → analyze → Jev scoring → select → order for flow → render (hard cuts)
 - `scripts/mcp-server.js`: MCP tools (`footage_*`, `jev_*`, editor/session tools); reads keys from `.dev.vars`
+- `scripts/beatsync.js`: beat-synced edits (song analysis → grouping → beat slots → hit-frame matching → movie-moment bridges → render)
+- `tools/music/analyze_song.py`: librosa beat/bar/drop/key analyzer (venv via `tools/music/setup.sh`)
 - `scripts/jev.js`: plain-fetch Jev (TypeSafe System One) client
 - `tools/airlock/`: `verify_and_convert.py` + macOS launchd installer
 - `recipes/`: brief, settings and clip lists of the 2026 reel (v1, v2)

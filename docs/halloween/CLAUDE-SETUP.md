@@ -43,8 +43,14 @@ Then run `npm install --legacy-peer-deps`. Peer-dependency warnings are expected
 - Verify by calling `footage_list`. An empty folder is fine at this point.
 
 ### 5. Firefox
-Walk through the README's *Firefox setup* section in order, one numbered item at a time. The person makes the changes themselves. Confirm each setting before moving on. The download folder must be `~/torrent-gate/firefox airlock`, so do step 6 first if that folder doesn't exist yet, or create it with `mkdir -p`.
+Start by opening the r/Piracy megathread (https://www.reddit.com/r/Piracy/wiki/megathread/) for them. If a browser tool is available, use it; otherwise give them the link.
+Walk them through its browser and ad-blocking sections; that's the setup Holden follows. Then go through the README's *Firefox setup* section in order, one numbered item at a time, and keep whichever setting is stricter where the two differ.
+The ground rule on footage sourcing still applies to the rest of the megathread. The person makes the changes themselves. Confirm each setting before moving on. The download folder must be `~/torrent-gate/firefox airlock`, so do step 6 first if that folder doesn't exist yet, or create it with `mkdir -p`.
 Then qBittorrent: point them to the official site only, then go through the three settings in the README.
+
+### 5b. Music analyzer
+Run `bash tools/music/setup.sh`. It should print `librosa ... ready`.
+Then ask where they keep songs for edits, and set `MUSIC_DIR=` in `.dev.vars` (default `~/Desktop/Edit Music`).
 
 ### 6. Airlock
 1. Run `bash tools/airlock/install.sh`.
@@ -61,3 +67,17 @@ Help them gather films from the allowed sources (see Ground rules). Everything d
 3. Report the per-film minutes and the shortfall. Adjust with `pins`, `maxShareOneMovie`, or a `refine` pass (see v2 in `recipes/`).
 4. Run `footage_build` with `{render: true, fit: "crop", audio: false, loadIntoUI: false}`. Use `loadIntoUI: true` only if they've started `npm run ffmpeg-server` and `npm run dev` and want to tweak the cut in the editor.
 5. Tell them where the file landed (`~/Movies/hyperedit/`), and check it plays with `ffprobe` and by opening it.
+
+### 9. Beat-synced edit
+Before planning, ask these one at a time, and skip any they've already answered:
+1. **Which songs, in what order?** A folder, specific files or an .m3u playlist. Should their order be kept (`order: "keep"`), or may you regroup similar songs (`"auto"`)?
+2. **How much of each song?** Full songs, or about N seconds each (`maxSongSeconds`; cuts land on phrase boundaries).
+3. **Format:** landscape 16:9, vertical 9:16 (TikTok/Reels/Shorts), 1:1 or 4:5.
+4. **Vibe:** what the footage should favour. Write the `brief` from their answer (wanted, with examples, and what to avoid).
+5. **Bridge moments:** any specific movie moments they want between song groups (a line, a shootout, an explosion)? Find them with `jev_search_media` and pass them as `moments` with the exact hit second. Otherwise they're picked automatically.
+
+Then:
+1. Run `music_list` and show the proposed groups (BPM, key). Adjust `order`, `minGroup` and `maxGroup` if they want changes.
+2. Run `beat_plan` → poll `footage_status`. Report the groups, the chosen moments (film plus timestamp), how many accents landed on real hits, and the minutes per film.
+3. Run `beat_build`. Tell them where the file is, and suggest watching each group change: the moment's hit should land exactly on the drop.
+4. To tweak: swap moments (`moments`), change `rhythm` (`beat` for frantic, `bar` for calmer), adjust the brief, or set `maxShareOneMovie`. Re-planning is quick because everything is cached.

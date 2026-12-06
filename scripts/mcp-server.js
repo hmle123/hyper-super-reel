@@ -24,6 +24,7 @@ try {
   }
 } catch { /* optional */ }
 const F = await import('./footage.js');
+const B = await import('./beatsync.js');
 
 const BASE = (process.env.HYPEREDIT_URL || 'http://localhost:3333').replace(/\/$/, '');
 const SESSIONS_DIR = join(tmpdir(), 'hyperedit-ffmpeg', 'sessions');
@@ -371,9 +372,49 @@ const tools = [
   },
   {
     name: 'footage_status',
-    description: 'Poll a background job (normalize / plan / build).',
+    description: 'Poll a background job (normalize / plan / build / music / beat-plan / beat-build).',
     inputSchema: { type: 'object', properties: { jobId: { type: 'string' } }, required: ['jobId'] },
     run: a => { const j = jobs.get(a.jobId); if (!j) throw new Error('Unknown jobId (jobs live only while this MCP process runs)'); return { ...j, elapsedSec: Math.round((Date.now() - j.startedAt) / 1000) }; },
+  },
+  // ----- Beat-synced edits (music + footage) -----
+  {
+    name: 'music_list',
+    description: `Analyze the songs for a beat-synced edit (default folder ${B.musicDir()}, override with MUSIC_DIR, dir, files or an .m3u playlist): BPM, key (Camelot), drops, length. Also shows how they would be grouped for blending. Background job (first analysis ~10 s per song, then cached).`,
+    inputSchema: { type: 'object', properties: { dir: { type: 'string' }, files: { type: 'array', items: { type: 'string' } }, playlist: { type: 'string' },
+      order: { type: 'string', enum: ['auto', 'keep'] }, maxGroup: { type: 'number' }, minGroup: { type: 'number' } } },
+    run: a => startJob('music', async set => {
+      const songs = await B.analyzeSongs(B.listSongs(a), { onStatus: set });
+      const groups = B.groupSongs(songs, a);
+      return { songs: songs.map(B.songSummary), groups: groups.map(g => ({ bpm: g.bpm, songs: g.songs.map(s => `${s.title} (${s.bpm.toFixed(0)} BPM, ${s.camelot})`) })) };
+    }),
+  },
+  {
+    name: 'beat_plan',
+    description: 'Plan a beat-synced music edit from songs + the footage folder. Songs are grouped 3-5 at a time by tempo/key/energy, beatmatched and crossfaded within a group. Cuts follow the music (adaptive: every bar when quiet, every beat when loud, half-beats after drops). Jev scores footage against the brief, energy is matched to the music, and visual impacts (explosions, hits, flashes) land on accents. Between groups the music fades out and a movie moment plays with its own sound; its hit frame lands exactly on the next group\'s drop. Background job; then call beat_build.',
+    inputSchema: { type: 'object', properties: {
+      dir: { type: 'string', description: 'Music folder (default MUSIC_DIR).' }, files: { type: 'array', items: { type: 'string' } }, playlist: { type: 'string', description: '.m3u file' },
+      order: { type: 'string', enum: ['auto', 'keep'], description: 'auto = regroup songs by similarity (default); keep = playlist order, new group where blending is impossible.' },
+      minGroup: { type: 'number', description: 'Default 3.' }, maxGroup: { type: 'number', description: 'Default 5.' },
+      maxSongSeconds: { type: 'number', description: 'Cap each song (cut on a phrase boundary). 0 = full songs (default).' },
+      brief: { type: 'string', description: 'What footage to favour. Default: fast stylish music-video edit.' },
+      rhythm: { type: 'string', enum: ['adaptive', 'beat', 'bar', 'half'], description: 'Default adaptive.' },
+      aspect: { type: 'string', enum: ['16:9', '9:16', '1:1', '4:5'], description: 'Default 16:9.' },
+      openWithMoment: { type: 'boolean', description: 'Open the edit with a movie moment that drops into the first song (default false).' },
+      moments: { type: 'array', items: { type: 'object' }, description: 'Hand-picked movie moments, used first: [{movie: "Heat", hit: 5123.4, lead: 7}] (hit = second in the film of the impact frame or last word; lead = seconds before it). Find them with jev_search_media.' },
+      footageDir: { type: 'string' }, maxShareOneMovie: { type: 'number' }, minScore: { type: 'number' }, impactShortlist: { type: 'number', description: 'Clips checked for exact hit frames (default 400).' },
+      crossfadeBeats: { type: 'number', description: 'Default 16.' }, groupFadeBeats: { type: 'number', description: 'Default 8.' },
+    } },
+    run: a => startJob('beat-plan', set => B.planBeatEdit(a, { onStatus: set })),
+  },
+  {
+    name: 'beat_build',
+    description: 'Render a beat plan to an mp4 with the music (frame-exact cuts, songs tempo-matched and crossfaded, movie-moment audio, loudness-normalised to -14 LUFS). Background job.',
+    inputSchema: { type: 'object', properties: { planId: { type: 'string', description: 'Default: latest beat plan.' }, outputPath: { type: 'string' } } },
+    run: a => startJob('beat-build', async set => {
+      const plan = B.loadBeatPlan(a.planId);
+      const dest = a.outputPath || join(homedir(), 'Movies', 'hyperedit', `${plan.id}.mp4`);
+      return B.renderBeatPlan(plan, dest, { onProgress: (d, n, msg) => set(msg || `rendering cut ${d}/${n}`) });
+    }),
   },
   {
     name: 'jev_search_media',
